@@ -12,7 +12,7 @@ Personal portfolio website featuring research projects, publications, and CV.
 | `about.html` | About / bio |
 | `research.html` | Research projects |
 | `cv.html` | Curriculum vitae |
-| `her-os.html` | Her OS project page |
+| `her-os.html` | Forwards to `research.html` |
 | `zenith.html` | ZENith project page |
 
 ## Hosting
