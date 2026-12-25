@@ -102,7 +102,7 @@ Frame.words=function(w,s,n,r,before){r=r||0;var F=function(n){return String(n).r
  var small=matchMedia('(max-width:860px),(max-aspect-ratio:1/1)').matches,d=Frame.step(k,r,before);
  return{title:'From one question to 32 apps',
  lead:'This is a map of the 32 exam-preparation apps I have built. It starts inside one question and moves out until all of them are in view.',
- note:'Every question, link and number here is real, taken from the apps’ own files. The drawn form and its movement are my composition.',
+ note:'A portrait of the system behind the apps. Every ring, hand, and thread stands for something real.',
  loop:(kn==k+1?'One step deeper: follow “':'Follow “')+n.via.term.replace(/-/g,'-\u2060')+'” into another app',
  via:{big:n.via.term,line:'This term is taught in the '+s.app+' app and in the '+n.app+' app.'},
  list:[{name:'One question',count:'1',big:s.ask,line:!r?'One question for '+s.exam+'. The rings show when it comes back: after 1, 3, 7, 14 and 30 days.':'One question for '+s.exam+(small?'. Depth '+k+' of 6. '+d:', reached through the term '+s.via.term+'.')},
