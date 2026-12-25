@@ -1,212 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZENith · Anthony C. Perry</title>
-    <meta name="description" content="Real-time yoga-form feedback from a webcam: MediaPipe pose estimation, 30 joint-angle features, and a variational autoencoder trained on correct form.">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="ZENith · Anthony C. Perry">
-    <meta property="og:description" content="Real-time yoga-form feedback from a webcam: MediaPipe pose estimation, 30 joint-angle features, and a variational autoencoder trained on correct form.">
-    <meta property="og:image" content="https://aperry938.github.io/images/og-card.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Anthony C. Perry — Human-AI Interaction, AI Safety, Adaptive Learning Systems">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:url" content="https://aperry938.github.io/zenith.html">
-    <link rel="icon" type="image/png" href="favicon-32.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#FAF9F6">
-    <link rel="canonical" href="https://aperry938.github.io/zenith.html">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f1f2ec">
+<title>ZENith: feedback on yoga form through a webcam</title>
+<meta name="darkreader-lock"><meta name="color-scheme" content="only light">
+<meta name="description" content="Earlier work in computer vision, 2025. Thirty measures of the body, taken from a webcam, recognize ten yoga poses and compare each with its own correct form. Recordings of one person, me.">
+<link rel="canonical" href="https://aperry938.github.io/zenith.html">
+<link rel="icon" type="image/png" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Anthony C. Perry"><meta property="og:title" content="ZENith: feedback on yoga form through a webcam"><meta property="og:description" content="Earlier work in computer vision, 2025. Thirty measures of the body, taken from a webcam, recognize ten yoga poses and compare each with its own correct form. Recordings of one person, me."><meta property="og:url" content="https://aperry938.github.io/zenith.html">
+<meta property="og:image" content="https://aperry938.github.io/images/og-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="An open brush circle in ink and green beside the name Anthony C. Perry"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="pages.css">
+</head><body><a class="skip" href="#main">Skip to the text</a><nav aria-label="Main"><div class="w"><a href="index.html" aria-label="Anthony C. Perry, start page"><svg class="seal" viewBox="0 0 64 64" role="img" aria-label="Seal with the initials A P"><path d="M4 3.5 33 2.6 60.5 4 61.4 31 60 60.6 30 61.5 3.2 60 2.6 32Z" fill="var(--pine)"/><path d="M8 8H56V56H8Z" fill="none" stroke="var(--paper)" stroke-width="1.4"/><text x="32" y="42.5" text-anchor="middle" font-family="Shippori Mincho,Georgia,serif" font-weight="500" font-size="28" letter-spacing="-1.5" fill="var(--paper)">AP</text></svg></a><div><a href="index.html#work">Work</a><a href="index.html#research">Research</a><a href="index.html#background">Background</a><a href="cv.html">CV</a></div></div></nav>
+<div class="w"><main id="main">
+<header class="top"><h1>ZENith</h1><p class="sub">Earlier work in computer vision, 2025</p><p class="lead">Feedback on yoga form through a webcam, built where kinesiology and computer science meet.</p></header>
+<figure class="pic"><ul class="poses"><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M83 -765L-92 -780L-48 -507L48 -500Z" fill="var(--pine)" opacity=".14"/><path d="M48 -500L-48 -507M48 -500L83 -765M-48 -507L-92 -780M83 -765L99 -612M99 -612L147 -485M-92 -780L-123 -614M-123 -614L-159 -480M147 -485L165 -447M147 -485L163 -445M147 -485L156 -458M-159 -480L-174 -440M-159 -480L-166 -437M-159 -480L-157 -449M48 -500L39 -273M39 -273L43 -74M-48 -507L-50 -279M-50 -279L-82 -72M43 -74L32 -50M43 -74L86 -2M-82 -72L-81 -45M-82 -72L-53 0M83 -765L-92 -780M32 -50L86 -2M-81 -45L-53 0M165 -447L163 -445M-174 -440L-166 -437" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="27" cy="-904" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="83" cy="-765" r="13"/><circle cx="-92" cy="-780" r="13"/><circle cx="99" cy="-612" r="13"/><circle cx="-123" cy="-614" r="13"/><circle cx="147" cy="-485" r="13"/><circle cx="-159" cy="-480" r="13"/><circle cx="165" cy="-447" r="8"/><circle cx="-174" cy="-440" r="8"/><circle cx="163" cy="-445" r="8"/><circle cx="-166" cy="-437" r="8"/><circle cx="156" cy="-458" r="8"/><circle cx="-157" cy="-449" r="8"/><circle cx="48" cy="-500" r="13"/><circle cx="-48" cy="-507" r="13"/><circle cx="39" cy="-273" r="13"/><circle cx="-50" cy="-279" r="13"/><circle cx="43" cy="-74" r="13"/><circle cx="-82" cy="-72" r="13"/><circle cx="32" cy="-50" r="8"/><circle cx="-81" cy="-45" r="8"/><circle cx="86" cy="-2" r="8"/><circle cx="-53" cy="0" r="8"/></g></svg><span>Mountain</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M114 -718L-33 -715L-47 -452L47 -447Z" fill="var(--pine)" opacity=".14"/><path d="M47 -447L-47 -452M47 -447L114 -718M-47 -452L-33 -715M114 -718L207 -720M207 -720L303 -738M-33 -715L-47 -670M-47 -670L-119 -666M303 -738L340 -747M303 -738L339 -749M303 -738L324 -745M-119 -666L-140 -668M-119 -666L-141 -670M-119 -666L-133 -667M47 -447L157 -306M157 -306L153 -73M-47 -452L-81 -344M-81 -344L-114 -230M153 -73L132 -45M153 -73L216 0M-114 -230L-108 -210M-114 -230L-172 -200M114 -718L-33 -715M132 -45L216 0M-108 -210L-172 -200M340 -747L339 -749M-140 -668L-141 -670" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="35" cy="-824" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="114" cy="-718" r="13"/><circle cx="-33" cy="-715" r="13"/><circle cx="207" cy="-720" r="13"/><circle cx="-47" cy="-670" r="13"/><circle cx="303" cy="-738" r="13"/><circle cx="-119" cy="-666" r="13"/><circle cx="340" cy="-747" r="8"/><circle cx="-140" cy="-668" r="8"/><circle cx="339" cy="-749" r="8"/><circle cx="-141" cy="-670" r="8"/><circle cx="324" cy="-745" r="8"/><circle cx="-133" cy="-667" r="8"/><circle cx="47" cy="-447" r="13"/><circle cx="-47" cy="-452" r="13"/><circle cx="157" cy="-306" r="13"/><circle cx="-81" cy="-344" r="13"/><circle cx="153" cy="-73" r="13"/><circle cx="-114" cy="-230" r="13"/><circle cx="132" cy="-45" r="8"/><circle cx="-108" cy="-210" r="8"/><circle cx="216" cy="0" r="8"/><circle cx="-172" cy="-200" r="8"/></g></svg><span>Warrior II</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M106 -719L-71 -730L-47 -481L47 -465Z" fill="var(--pine)" opacity=".14"/><path d="M47 -465L-47 -481M47 -465L106 -719M-47 -481L-71 -730M106 -719L191 -606M191 -606L73 -633M-71 -730L-96 -601M-96 -601L32 -631M73 -633L55 -656M73 -633L53 -668M73 -633L56 -662M32 -631L53 -654M32 -631L51 -665M32 -631L45 -658M47 -465L8 -251M8 -251L-25 -58M-47 -481L-226 -385M-226 -385L-25 -399M-25 -58L-39 -39M-25 -58L-2 0M-25 -399L4 -410M-25 -399L14 -327M106 -719L-71 -730M-39 -39L-2 0M4 -410L14 -327M55 -656L53 -668M53 -654L51 -665" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="39" cy="-835" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="106" cy="-719" r="13"/><circle cx="-71" cy="-730" r="13"/><circle cx="191" cy="-606" r="13"/><circle cx="-96" cy="-601" r="13"/><circle cx="73" cy="-633" r="13"/><circle cx="32" cy="-631" r="13"/><circle cx="55" cy="-656" r="8"/><circle cx="53" cy="-654" r="8"/><circle cx="53" cy="-668" r="8"/><circle cx="51" cy="-665" r="8"/><circle cx="56" cy="-662" r="8"/><circle cx="45" cy="-658" r="8"/><circle cx="47" cy="-465" r="13"/><circle cx="-47" cy="-481" r="13"/><circle cx="8" cy="-251" r="13"/><circle cx="-226" cy="-385" r="13"/><circle cx="-25" cy="-58" r="13"/><circle cx="-25" cy="-399" r="13"/><circle cx="-39" cy="-39" r="8"/><circle cx="4" cy="-410" r="8"/><circle cx="-2" cy="0" r="8"/><circle cx="14" cy="-327" r="8"/></g></svg><span>Tree</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M74 -613L-41 -624L-37 -367L37 -364Z" fill="var(--pine)" opacity=".14"/><path d="M37 -364L-37 -367M37 -364L74 -613M-37 -367L-41 -624M74 -613L103 -728M103 -728L80 -847M-41 -624L-11 -749M-11 -749L42 -852M80 -847L75 -877M80 -847L70 -878M80 -847L68 -867M42 -852L55 -882M42 -852L54 -886M42 -852L52 -876M37 -364L65 -202M65 -202L28 -55M-37 -367L15 -201M15 -201L0 -56M28 -55L12 -39M28 -55L53 0M0 -56L-9 -41M0 -56L27 -2M74 -613L-41 -624M12 -39L53 0M-9 -41L27 -2M75 -877L70 -878M55 -882L54 -886" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="25" cy="-693" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="74" cy="-613" r="13"/><circle cx="-41" cy="-624" r="13"/><circle cx="103" cy="-728" r="13"/><circle cx="-11" cy="-749" r="13"/><circle cx="80" cy="-847" r="13"/><circle cx="42" cy="-852" r="13"/><circle cx="75" cy="-877" r="8"/><circle cx="55" cy="-882" r="8"/><circle cx="70" cy="-878" r="8"/><circle cx="54" cy="-886" r="8"/><circle cx="68" cy="-867" r="8"/><circle cx="52" cy="-876" r="8"/><circle cx="37" cy="-364" r="13"/><circle cx="-37" cy="-367" r="13"/><circle cx="65" cy="-202" r="13"/><circle cx="15" cy="-201" r="13"/><circle cx="28" cy="-55" r="13"/><circle cx="0" cy="-56" r="13"/><circle cx="12" cy="-39" r="8"/><circle cx="-9" cy="-41" r="8"/><circle cx="53" cy="0" r="8"/><circle cx="27" cy="-2" r="8"/></g></svg><span>Chair</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M17 -498L-65 -493L-30 -198L30 -223Z" fill="var(--pine)" opacity=".14"/><path d="M30 -223L-30 -198M30 -223L17 -498M-30 -198L-65 -493M17 -498L62 -632M62 -632L77 -766M-65 -493L-36 -654M-36 -654L-11 -803M77 -766L78 -796M77 -766L73 -803M77 -766L69 -794M-11 -803L-14 -853M-11 -803L-10 -854M-11 -803L-5 -839M30 -223L226 -273M226 -273L227 -33M-30 -198L-176 -54M-176 -54L-369 -97M227 -33L203 -2M227 -33L321 0M-369 -97L-385 -118M-369 -97L-441 -72M17 -498L-65 -493M203 -2L321 0M-385 -118L-441 -72M78 -796L73 -803M-14 -853L-10 -854" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="31" cy="-573" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="17" cy="-498" r="13"/><circle cx="-65" cy="-493" r="13"/><circle cx="62" cy="-632" r="13"/><circle cx="-36" cy="-654" r="13"/><circle cx="77" cy="-766" r="13"/><circle cx="-11" cy="-803" r="13"/><circle cx="78" cy="-796" r="8"/><circle cx="-14" cy="-853" r="8"/><circle cx="73" cy="-803" r="8"/><circle cx="-10" cy="-854" r="8"/><circle cx="69" cy="-794" r="8"/><circle cx="-5" cy="-839" r="8"/><circle cx="30" cy="-223" r="13"/><circle cx="-30" cy="-198" r="13"/><circle cx="226" cy="-273" r="13"/><circle cx="-176" cy="-54" r="13"/><circle cx="227" cy="-33" r="13"/><circle cx="-369" cy="-97" r="13"/><circle cx="203" cy="-2" r="8"/><circle cx="-385" cy="-118" r="8"/><circle cx="321" cy="0" r="8"/><circle cx="-441" cy="-72" r="8"/></g></svg><span>Crescent lunge</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M42 -679L-77 -686L-45 -386L45 -395Z" fill="var(--pine)" opacity=".14"/><path d="M45 -395L-45 -386M45 -395L42 -679M-45 -386L-77 -686M42 -679L95 -800M95 -800L96 -944M-77 -686L-67 -825M-67 -825L-32 -967M96 -944L95 -975M96 -944L85 -980M96 -944L81 -968M-32 -967L-25 -999M-32 -967L-19 -1000M-32 -967L-12 -989M45 -395L211 -298M211 -298L220 -63M-45 -386L-158 -243M-158 -243L-293 -204M220 -63L198 -30M220 -63L317 0M-293 -204L-309 -210M-293 -204L-294 -155M42 -679L-77 -686M198 -30L317 0M-309 -210L-294 -155M95 -975L85 -980M-25 -999L-19 -1000" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="13" cy="-754" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="42" cy="-679" r="13"/><circle cx="-77" cy="-686" r="13"/><circle cx="95" cy="-800" r="13"/><circle cx="-67" cy="-825" r="13"/><circle cx="96" cy="-944" r="13"/><circle cx="-32" cy="-967" r="13"/><circle cx="95" cy="-975" r="8"/><circle cx="-25" cy="-999" r="8"/><circle cx="85" cy="-980" r="8"/><circle cx="-19" cy="-1000" r="8"/><circle cx="81" cy="-968" r="8"/><circle cx="-12" cy="-989" r="8"/><circle cx="45" cy="-395" r="13"/><circle cx="-45" cy="-386" r="13"/><circle cx="211" cy="-298" r="13"/><circle cx="-158" cy="-243" r="13"/><circle cx="220" cy="-63" r="13"/><circle cx="-293" cy="-204" r="13"/><circle cx="198" cy="-30" r="8"/><circle cx="-309" cy="-210" r="8"/><circle cx="317" cy="0" r="8"/><circle cx="-294" cy="-155" r="8"/></g></svg><span>High lunge</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M160 -543L93 -693L-51 -381L51 -381Z" fill="var(--pine)" opacity=".14"/><path d="M51 -381L-51 -381M51 -381L160 -543M-51 -381L93 -693M160 -543L213 -392M213 -392L142 -364M93 -693L158 -842M158 -842L269 -933M142 -364L112 -331M142 -364L95 -348M142 -364L102 -362M269 -933L307 -963M269 -933L319 -953M269 -933L309 -941M51 -381L211 -310M211 -310L210 -67M-51 -381L-139 -292M-139 -292L-229 -199M210 -67L180 -31M210 -67L293 0M-229 -199L-229 -176M-229 -199L-320 -177M160 -543L93 -693M180 -31L293 0M-229 -176L-320 -177M112 -331L95 -348M307 -963L319 -953" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="157" cy="-674" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="160" cy="-543" r="13"/><circle cx="93" cy="-693" r="13"/><circle cx="213" cy="-392" r="13"/><circle cx="158" cy="-842" r="13"/><circle cx="142" cy="-364" r="13"/><circle cx="269" cy="-933" r="13"/><circle cx="112" cy="-331" r="8"/><circle cx="307" cy="-963" r="8"/><circle cx="95" cy="-348" r="8"/><circle cx="319" cy="-953" r="8"/><circle cx="102" cy="-362" r="8"/><circle cx="309" cy="-941" r="8"/><circle cx="51" cy="-381" r="13"/><circle cx="-51" cy="-381" r="13"/><circle cx="211" cy="-310" r="13"/><circle cx="-139" cy="-292" r="13"/><circle cx="210" cy="-67" r="13"/><circle cx="-229" cy="-199" r="13"/><circle cx="180" cy="-31" r="8"/><circle cx="-229" cy="-176" r="8"/><circle cx="293" cy="0" r="8"/><circle cx="-320" cy="-177" r="8"/></g></svg><span>Extended side angle</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M179 -395L171 -603L-56 -443L56 -395Z" fill="var(--pine)" opacity=".14"/><path d="M56 -395L-56 -443M56 -395L179 -395M-56 -443L171 -603M179 -395L168 -241M168 -241L192 -101M171 -603L152 -733M152 -733L148 -895M192 -101L203 -63M192 -101L205 -57M192 -101L199 -70M148 -895L148 -933M148 -895L155 -932M148 -895L154 -916M56 -395L151 -233M151 -233L256 -46M-56 -443L-154 -279M-154 -279L-240 -113M256 -46L255 -14M256 -46L344 0M-240 -113L-236 -96M-240 -113L-293 -68M179 -395L171 -603M255 -14L344 0M-236 -96L-293 -68M203 -63L205 -57M148 -933L155 -932" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="253" cy="-538" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="179" cy="-395" r="13"/><circle cx="171" cy="-603" r="13"/><circle cx="168" cy="-241" r="13"/><circle cx="152" cy="-733" r="13"/><circle cx="192" cy="-101" r="13"/><circle cx="148" cy="-895" r="13"/><circle cx="203" cy="-63" r="8"/><circle cx="148" cy="-933" r="8"/><circle cx="205" cy="-57" r="8"/><circle cx="155" cy="-932" r="8"/><circle cx="199" cy="-70" r="8"/><circle cx="154" cy="-916" r="8"/><circle cx="56" cy="-395" r="13"/><circle cx="-56" cy="-443" r="13"/><circle cx="151" cy="-233" r="13"/><circle cx="-154" cy="-279" r="13"/><circle cx="256" cy="-46" r="13"/><circle cx="-240" cy="-113" r="13"/><circle cx="255" cy="-14" r="8"/><circle cx="-236" cy="-96" r="8"/><circle cx="344" cy="0" r="8"/><circle cx="-293" cy="-68" r="8"/></g></svg><span>Triangle</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M294 -298L139 -251L-34 -322L34 -333Z" fill="var(--pine)" opacity=".14"/><path d="M34 -333L-34 -322M34 -333L294 -298M-34 -322L139 -251M294 -298L311 -154M311 -154L391 -71M139 -251L105 -95M105 -95L244 -32M391 -71L442 -48M391 -71L433 -48M391 -71L408 -53M244 -32L283 0M244 -32L295 -20M244 -32L286 -36M34 -333L-95 -302M-95 -302L-213 -305M-34 -322L-134 -299M-134 -299L-256 -310M-213 -305L-236 -319M-213 -305L-210 -251M-256 -310L-277 -325M-256 -310L-243 -246M294 -298L139 -251M-236 -319L-210 -251M-277 -325L-243 -246M442 -48L433 -48M283 0L295 -20" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="331" cy="-232" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="294" cy="-298" r="13"/><circle cx="139" cy="-251" r="13"/><circle cx="311" cy="-154" r="13"/><circle cx="105" cy="-95" r="13"/><circle cx="391" cy="-71" r="13"/><circle cx="244" cy="-32" r="13"/><circle cx="442" cy="-48" r="8"/><circle cx="283" cy="0" r="8"/><circle cx="433" cy="-48" r="8"/><circle cx="295" cy="-20" r="8"/><circle cx="408" cy="-53" r="8"/><circle cx="286" cy="-36" r="8"/><circle cx="34" cy="-333" r="13"/><circle cx="-34" cy="-322" r="13"/><circle cx="-95" cy="-302" r="13"/><circle cx="-134" cy="-299" r="13"/><circle cx="-213" cy="-305" r="13"/><circle cx="-256" cy="-310" r="13"/><circle cx="-236" cy="-319" r="8"/><circle cx="-277" cy="-325" r="8"/><circle cx="-210" cy="-251" r="8"/><circle cx="-243" cy="-246" r="8"/></g></svg><span>Plank</span></li><li><svg viewBox="-480 -1040 960 1070" aria-hidden="true"><path d="M106 -384L-86 -394L-55 -504L55 -506Z" fill="var(--pine)" opacity=".14"/><path d="M55 -506L-55 -504M55 -506L106 -384M-55 -504L-86 -394M106 -384L196 -204M196 -204L258 -27M-86 -394L-104 -318M-104 -318L-164 -187M258 -27L296 -8M258 -27L275 0M258 -27L256 -5M-164 -187L-177 -157M-164 -187L-160 -159M-164 -187L-154 -167M55 -506L75 -252M75 -252L46 -301M-55 -504L-26 -254M-26 -254L3 -168M46 -301L40 -329M46 -301L20 -254M3 -168L10 -171M3 -168L23 -91M106 -384L-86 -394M40 -329L20 -254M10 -171L23 -91M296 -8L275 0M-177 -157L-160 -159" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><circle cx="17" cy="-311" r="46" fill="var(--pine)" fill-opacity=".14" stroke="var(--ink)" stroke-width="7"/><g fill="var(--pine)"><circle cx="106" cy="-384" r="13"/><circle cx="-86" cy="-394" r="13"/><circle cx="196" cy="-204" r="13"/><circle cx="-104" cy="-318" r="13"/><circle cx="258" cy="-27" r="13"/><circle cx="-164" cy="-187" r="13"/><circle cx="296" cy="-8" r="8"/><circle cx="-177" cy="-157" r="8"/><circle cx="275" cy="0" r="8"/><circle cx="-160" cy="-159" r="8"/><circle cx="256" cy="-5" r="8"/><circle cx="-154" cy="-167" r="8"/><circle cx="55" cy="-506" r="13"/><circle cx="-55" cy="-504" r="13"/><circle cx="75" cy="-252" r="13"/><circle cx="-26" cy="-254" r="13"/><circle cx="46" cy="-301" r="13"/><circle cx="3" cy="-168" r="13"/><circle cx="40" cy="-329" r="8"/><circle cx="10" cy="-171" r="8"/><circle cx="20" cy="-254" r="8"/><circle cx="23" cy="-91" r="8"/></g></svg><span>Downward dog</span></li></ul><figcaption>The ten poses, measured from webcam recordings of me<span class="names">: mountain, warrior II, tree, chair, crescent lunge, high lunge, extended side angle, triangle, plank, downward dog</span>. The heads are simplified.</figcaption></figure>
 
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-inner">
-            <a href="/" class="nav-brand">A.P.</a>
-            <ul class="nav-links">
-                <li><a href="/research.html">Research</a></li>
-                <li><a href="/about.html">About</a></li>
-                <li><a href="/cv.html">CV</a></li>
-            </ul>
-            <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </nav>
+<section><h2>The question</h2><div class="t"><p>Software can find 33 points of a body in a webcam picture. That says where the body is. It does not say how well it is moving. Two people can hold what looks like the same pose, one with the knee over the ankle, the other with a joint that gives way. The question was how far the measures a kinesiologist would use can tell the two apart.</p></div></section>
 
-    <!-- Mobile menu overlay -->
-    <div class="mobile-menu" aria-hidden="true" role="dialog" aria-label="Navigation menu">
-        <ul class="mobile-menu-links">
-            <li><a href="/research.html">Research</a></li>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/cv.html">CV</a></li>
-        </ul>
-    </div>
+<section><h2>How it works</h2><div class="t"><p>MediaPipe, Google’s pose software, returns the 33 points for every frame. From them I compute 30 measures that I designed: 16 joint angles, 6 proportions and alignments, 4 comparisons of the left side with the right, and 4 measures of steadiness.</p>
+<p>A random forest names the pose. Each of the ten poses has its own profile, the measures that matter for it and the range they had in the correct recordings. What falls outside that range becomes the feedback. A variational autoencoder trained only on correct form gives a second score: the worse it can rebuild a frame, the further that frame is from what it has learned.</p></div></section>
 
-    <main id="main">
+<section><h2>The recordings</h2><div class="t"><dl class="facts"><dt>Person</dt><dd>One, me.</dd><dt>Recordings</dt><dd>98 in ten poses: 50 in correct form, 48 with deliberate mistakes.</dd><dt>Camera</dt><dd>One webcam, 640 by 480 pixels, 30 frames a second.</dd><dt>Length</dt><dd>11 to 19 seconds each, about 45,000 frames in all.</dd></dl></div></section>
 
-    <!-- Article Header -->
-    <header class="article-header container">
-        <h1 class="font-technical">Bridging Body and Machine</h1>
-        <p class="article-meta"><span>November 2025</span></p>
-    </header>
+<section><h2>What came out</h2><div class="t"><p>The 30 measures name the pose as well as the 132 raw values they are computed from. With whole recordings held back for the test, they were right in 99.8% of frames, the raw values in 99.9%.</p>
+<p>Good form and poor form are harder to tell apart. Over all recordings the area under the curve is 0.77, where 0.5 is chance. For two poses, extended side angle and high lunge, the score did not separate them.</p>
+<p>Computing all 30 measures takes about 0.3 milliseconds a frame, fast enough for live video.</p></div></section>
 
-    <!-- Article Body -->
-    <section class="bio-section">
-        <div class="container">
-            <div class="bio-content">
-
-                <div class="bio-block fade-in">
-                    <p class="bio-lead">A movement quality assessment system combining 30 biomechanical features, a scoring pipeline, and a 100-video annotated dataset, applying kinesiology principles to real-time pose analysis.</p>
-                </div>
-
-                <!-- Section 1: The Question -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Question</h2>
-                    <p>Modern pose estimation frameworks like MediaPipe can track 33 body landmarks in real time from a single webcam feed. But landmark detection answers a narrow question: <em>where is the body?</em> It does not address the question a movement practitioner needs answered: <em>how well is the body moving?</em></p>
-                    <p>The distinction is significant. Two people can hold what appears to be the same yoga pose while exhibiting fundamentally different movement quality. One has proper joint alignment, distributed weight, and engaged stabilizing musculature. The other has compensatory patterns: a hyperextended knee masking hip inflexibility, a rotated pelvis creating the illusion of depth in a forward fold. A pose classifier labels both as &ldquo;Warrior II.&rdquo; A kinesiologist observes two distinct movement profiles.</p>
-                    <p>ZEN<sup class="zenith-ith">ith</sup> began with a question at the intersection of computer vision and human movement science: <em>can a computational system evaluate movement quality, not just pose identity, using the same biomechanical principles a human practitioner would apply?</em></p>
-                </div>
-
-                <!-- Section 2: The Approach -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Approach</h2>
-                    <p>The central idea is <strong>biomechanically-grounded feature engineering</strong>: rather than feeding raw landmark coordinates into a model, the system encodes the same anatomical measurements a kinesiologist would use to evaluate form.</p>
-
-                    <p><strong>30 biomechanical features.</strong> The features span four categories: 16 joint angles (bilateral shoulder flexion/abduction, elbow flexion, hip flexion/abduction, knee flexion, ankle dorsiflexion, spinal lateral flexion, trunk forward lean), 6 segment ratios (torso-leg ratio, arm span symmetry, stance width, shoulder-hip alignment, center-of-mass over base-of-support, head-spine alignment), 4 symmetry metrics (bilateral comparison of shoulder, elbow, hip, and knee angles), and 4 stability indicators (velocity variance, CoM oscillation, base-of-support area, weight distribution). These features are hand-designed from domain knowledge rather than learned from data, encoding clinical assessment principles directly into the representation.</p>
-
-                    <blockquote class="pull-quote fade-in">
-                        Classification tells you what a pose is. Biomechanical features tell you how well it&rsquo;s being performed. That shift from identity to quality is the difference between a pose library and a coaching system.
-                    </blockquote>
-
-                    <p><strong>Data-calibrated pose profiles.</strong> Each of the 10 poses has a pose-specific quality profile defining which features are critical and their ideal ranges. These profiles were calibrated from correct-form video distributions: the system records what &ldquo;good&rdquo; looks like for each pose across the annotated dataset, then measures deviations from those empirical baselines.</p>
-
-                    <p><strong>A 100-video annotated dataset.</strong> Existing yoga pose datasets (Yoga-82, others) support classification but lack ground-truth annotations for biomechanical correctness, making them unsuitable for quality assessment. This dataset contains 100 video sequences across 10 poses with deliberate variation in form quality, from textbook alignment to common compensatory patterns. Each video was annotated using a semi-automated protocol: the system proposed feature-level quality assessments, and a kinesiologist reviewed and corrected them. The dataset follows the Gebru et al. (2021) datasheet standard with a full dataset card and annotation protocol.</p>
-                </div>
-
-                <!-- Section 3: The Architecture -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Architecture</h2>
-                    <p>The pipeline has four stages, each translating between different representational levels.</p>
-                    <p><strong>Stage 1: Pose Estimation (MediaPipe  33 Landmarks).</strong> MediaPipe BlazePose processes each video frame and returns 33 3D landmark coordinates. This provides the spatial foundation for downstream analysis.</p>
-                    <p><strong>Stage 2: Biomechanical Feature Extraction (33 Landmarks  30 Features).</strong> Raw landmark coordinates lack the anatomical context needed for movement assessment. The feature extraction layer computes the 30 biomechanical features described above, with pose-specific weighting. A Warrior II evaluation emphasizes front knee flexion angle (target: 90&deg;), rear leg extension, hip abduction symmetry, and shoulder-line horizontality. A Tree Pose evaluation emphasizes standing-leg knee extension, hip external rotation of the lifted leg, and center-of-mass alignment over the base of support.</p>
-                    <p><strong>Stage 3: Quality Scoring (Pose Profiles + VAE).</strong> Quality is assessed through two complementary mechanisms. Pose-specific profiles compare the 30 features against calibrated ideal ranges, generating per-feature deviation scores. Simultaneously, a Variational Autoencoder trained on correct-form biomechanical features learns a latent distribution representing the space of &ldquo;correct&rdquo; execution. Reconstruction error provides a continuous quality score; the pattern of error localizes which aspects of the pose are problematic.</p>
-                    <p><strong>Stage 4: Classification &amp; Coaching (Random Forest + Gemini).</strong> The Random Forest classifies pose identity from the 30 biomechanical features, while quality scores and specific angle deviations feed into a Gemini-powered coaching module that generates natural-language feedback. The system can say: &ldquo;Your Warrior II front knee is at 72&deg;. Try to deepen to 90&deg;. Your hip abduction looks good. Watch your rear foot; it&rsquo;s rotating inward, which often compensates for tight hip flexors.&rdquo;</p>
-                </div>
-
-                <!-- Section 4: The Evidence -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Evidence</h2>
-                    <p>Four evaluation studies validate different aspects of the pipeline.</p>
-                    <p><strong>Ablation study.</strong> Stratified 5-fold cross-validation across 4,587 frames and 10 pose classes compared four feature conditions (RAW landmarks, BIO features, RAW+BIO, BIO+TEMPORAL) with two classifiers (Random Forest, MLP). The 30 biomechanical features achieved equivalent classification accuracy to 132 raw landmarks (a <strong>4.4&times; dimensionality reduction</strong>) while preserving the interpretability needed for quality feedback.</p>
-                    <p><strong>Quality validation.</strong> The composite score was checked against the author&rsquo;s own ratings, which were derived by binning the same score, so the agreement (&rho;&nbsp;=&nbsp;0.958) shows internal consistency rather than independent validation. Ratings from other practitioners are the next step.</p>
-                    <p><strong>VAE discrimination.</strong> The Bio-VAE (308 latent dimensions), trained only on correct-form examples, produced a <strong>9.84&times; reconstruction error ratio</strong> between correct and incorrect form, demonstrating reliable quality discrimination without requiring labeled negative examples.</p>
-                    <p><strong>Latency benchmarks.</strong> The full biomechanical pipeline executes in 0.29ms per frame, <strong>less than 1% of the 30fps frame budget</strong>, indicating that the feature extraction layer does not introduce meaningful latency overhead.</p>
-                </div>
-
-                <!-- Section 5: What I Learned -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">What I Learned</h2>
-                    <p>The central methodological tension in this project is the use of the researcher as both practitioner and dataset subject. In quantitative computer science, this is typically considered a limitation (N=1, no inter-rater reliability, potential bias in ground-truth labeling). In the phenomenological and kinesiology traditions, however, the trained practitioner&rsquo;s body serves as a calibrated instrument. The semi-automated annotation protocol was designed to bridge these perspectives: the system proposes assessments, the practitioner corrects them, and ratings from independent practitioners are needed before the pipeline can be said to produce clinically meaningful output.</p>
-
-                    <blockquote class="pull-quote fade-in">
-                        The semi-automated annotation protocol treats embodied expertise as ground truth, with the practitioner&rsquo;s trained proprioception as the labeling function, while maintaining systematic oversight through structured review.
-                    </blockquote>
-
-                    <p>An unexpected finding emerged from the VAE latent space. Poses that would typically be grouped by difficulty did not cluster that way in the learned representation. Instead, the latent space organized primarily by <em>mechanical chain</em>&mdash;poses that load similar joint systems clustered together regardless of subjective difficulty. Tree Pose and Crescent Lunge appeared near each other (both load the single-leg stance chain with hip stabilization demands), while Warrior II and Triangle were more distant than expected despite similar stance widths (the trunk orientation difference creates distinct kinetic chains).</p>
-                    <p>Two pose profiles (Extended Side Angle and High Lunge) showed poor discrimination between correct and incorrect form. This likely reflects either insufficient profile specificity or narrower quality spectra that the current feature set does not capture well. The next step is targeted data collection and profile recalibration for these poses.</p>
-                    <p>The single-performer limitation is the most significant constraint. While the quality validation demonstrates strong correlation with expert judgment, the system has been calibrated to one body&rsquo;s biomechanics. Extending to diverse body types would require personalized biomechanical baselines, an open research direction that connects to the broader challenge of adaptive human-AI systems.</p>
-                </div>
-
-                <!-- References -->
-                <div class="article-references fade-in">
-                    <h2 class="font-technical">References</h2>
-                    <ol>
-                        <li>Lugaresi, C., Tang, J., Nash, H., McClanahan, C., Uboweja, E., Hays, M., ... &amp; Grundmann, M. (2019). MediaPipe: A framework for building perception pipelines. <em>arXiv preprint arXiv:1906.08172.</em></li>
-                        <li>Kingma, D. P., &amp; Welling, M. (2014). Auto-encoding variational Bayes. <em>Proceedings of the 2nd International Conference on Learning Representations (ICLR).</em></li>
-                        <li>Neumann, D. A. (2010). <em>Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation</em> (2nd ed.). Mosby/Elsevier.</li>
-                        <li>Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daum&eacute; III, H., &amp; Crawford, K. (2021). Datasheets for datasets. <em>Communications of the ACM, 64</em>(12), 86&ndash;92.</li>
-                        <li>Breiman, L. (2001). Random forests. <em>Machine Learning, 45</em>(1), 5&ndash;32.</li>
-                        <li>Chen, Y., Tian, Y., &amp; He, M. (2020). Monocular human pose estimation: A survey of deep learning-based methods. <em>Computer Vision and Image Understanding, 192</em>, 102897.</li>
-                        <li>Varela, F. J., &amp; Shear, J. (1999). First-person methodologies: What, why, how? <em>Journal of Consciousness Studies, 6</em>(2&ndash;3), 1&ndash;14.</li>
-                    </ol>
-                </div>
-
-                <!-- Article Navigation -->
-                <nav class="article-nav fade-in">
-                    <a href="/interactive-ai-map.html">Interactive AI Map</a>
-                    <a href="/somnia.html">Next: Somnia.ai</a>
-                </nav>
-
-            </div>
-        </div>
-    </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <h2 class="font-technical footer-heading">Get in Touch</h2>
-            <a href="#" class="btn-primary font-technical email-link">Send Email</a>
-            <p class="footer-location">Wellington, New Zealand</p>
-            <div class="footer-links">
-                <a href="https://orcid.org/0009-0000-2598-1296">ORCID</a>
-                <a href="https://www.linkedin.com/in/anthony-c-perry">LinkedIn</a>
-                <a href="https://github.com/aperry938">GitHub</a>
-            </div>
-            <p class="footer-copy">&copy; 2026 Anthony C. Perry</p>
-        </div>
-    </footer>
-
-    <script>
-    (function() {
-        if (!('IntersectionObserver' in window)) return;
-        var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.fade-in').forEach(function(el) {
-            observer.observe(el);
-        });
-    })();
-    (function(){var u='anthonycperry21',d='gmail.com',e=u+'@'+d;document.querySelectorAll('.email-link').forEach(function(a){a.href='mai'+'lto:'+e;if(a.classList.contains('cv-email'))a.textContent=e;});})();
-    /* Mobile Hamburger Menu */
-    (function() {
-        var hamburger = document.querySelector('.nav-hamburger');
-        var mobileMenu = document.querySelector('.mobile-menu');
-        if (!hamburger || !mobileMenu) return;
-        function toggleMenu() {
-            var isOpen = document.body.classList.toggle('menu-open');
-            hamburger.setAttribute('aria-expanded', isOpen);
-            mobileMenu.setAttribute('aria-hidden', !isOpen);
-        }
-        hamburger.addEventListener('click', toggleMenu);
-        mobileMenu.querySelectorAll('a').forEach(function(link) {
-            link.addEventListener('click', function() {
-                document.body.classList.remove('menu-open');
-                hamburger.setAttribute('aria-expanded', 'false');
-                mobileMenu.setAttribute('aria-hidden', 'true');
-            });
-        });
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && document.body.classList.contains('menu-open')) {
-                toggleMenu();
-                hamburger.focus();
-            }
-        });
-    })();
-    </script>
-</body>
-</html>
+<section><h2>Limits</h2><div class="t"><p>One body and one camera: nothing here says how it would do with other people. The correct ranges come from the same recordings the score was tested on, and nobody but me has rated them. Other bodies and independent ratings would be the next step.</p>
+<p class="links"><a href="https://github.com/aperry938/zenith-mvp">Code</a><a href="https://github.com/aperry938/zenith-mvp/blob/main/DATASET_CARD.md">Description of the recordings</a></p></div></section>
+<section class="end" id="contact"><h2>Contact</h2><div class="t"><h3>I’m looking for a supervisor from <span class="nowrap">mid-2027</span> for research on how AI, as it becomes part of daily life, changes the way people communicate and relate to each other.</h3><p class="links"><a class="email-link" href="#contact">Email</a><noscript><span>anthonycperry21 (at) gmail.com</span></noscript><a href="cv.html">CV</a><a href="https://www.linkedin.com/in/anthony-c-perry">LinkedIn</a><a href="https://orcid.org/0009-0000-2598-1296">ORCID</a><a href="https://github.com/aperry938">GitHub</a></p></div></section>
+</main><footer><svg class="seal" viewBox="0 0 64 64" role="img" aria-label="Seal with the initials A P"><path d="M4 3.5 33 2.6 60.5 4 61.4 31 60 60.6 30 61.5 3.2 60 2.6 32Z" fill="var(--pine)"/><path d="M8 8H56V56H8Z" fill="none" stroke="var(--paper)" stroke-width="1.4"/><text x="32" y="42.5" text-anchor="middle" font-family="Shippori Mincho,Georgia,serif" font-weight="500" font-size="28" letter-spacing="-1.5" fill="var(--paper)">AP</text></svg><p>© 2026 Anthony C. Perry</p></footer></div><script>(function(){var u='anthonycperry21',d='gmail.com';document.querySelectorAll('.email-link').forEach(function(a){a.href='mailto:'+u+'@'+d;if(a.hasAttribute('data-show'))a.textContent=u+'@'+d})})()</script>
+</body></html>

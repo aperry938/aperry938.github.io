@@ -1,633 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anthony C. Perry — Academic CV</title>
-<link rel="icon" type="image/png" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Academic CV of Anthony C. Perry — human-AI interaction, AI safety, and adaptive learning systems.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Anthony C. Perry — Academic CV">
-<meta property="og:description" content="Academic CV of Anthony C. Perry — human-AI interaction, AI safety, and adaptive learning systems.">
-<meta property="og:image" content="https://aperry938.github.io/images/og-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Anthony C. Perry — Human-AI Interaction, AI Safety, Adaptive Learning Systems">
-<meta property="og:url" content="https://aperry938.github.io/cv.html">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FAF9F6">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f1f2ec">
+<title>CV of Anthony C. Perry</title>
+<meta name="darkreader-lock"><meta name="color-scheme" content="only light">
+<meta name="description" content="CV of Anthony C. Perry: a pre-registered study of AI use and self-disclosure, two master’s degrees (computer science, kinesiology), Meridian Labs, US Air Force.">
 <link rel="canonical" href="https://aperry938.github.io/cv.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" type="image/png" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="profile"><meta property="og:site_name" content="Anthony C. Perry"><meta property="og:title" content="CV of Anthony C. Perry"><meta property="og:description" content="CV of Anthony C. Perry: a pre-registered study of AI use and self-disclosure, two master’s degrees (computer science, kinesiology), Meridian Labs, US Air Force."><meta property="og:url" content="https://aperry938.github.io/cv.html">
+<meta property="og:image" content="https://aperry938.github.io/images/og-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="An open brush circle in ink and green beside the name Anthony C. Perry"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
-  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-  :root {
-    --serif: 'EB Garamond', 'Georgia', 'Times New Roman', serif;
-    --sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
-    --text: #1a1a1a;
-    --text-secondary: #4a4a4a;
-    --text-light: #6b6b6b;
-    --accent: #1a3a5c;
-    --rule: #c8c8c8;
-    --bg: #ffffff;
-  }
-
-  @page {
-    size: letter;
-    margin: 0.7in 0.75in;
-  }
-
-  body {
-    font-family: var(--serif);
-    font-size: 11pt;
-    line-height: 1.45;
-    color: var(--text);
-    background: var(--bg);
-    max-width: 8.5in;
-    margin: 0 auto;
-    padding: 0.7in 0.75in;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  @media print {
-            .no-print { display: none !important; }
-    body { padding: 0; }
-  }
-
-  /* === HEADER === */
-  header {
-    text-align: center;
-    margin-bottom: 18pt;
-    padding-bottom: 12pt;
-    border-bottom: 2px solid var(--accent);
-  }
-
-  header h1 {
-    font-family: var(--sans);
-    font-size: 22pt;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    color: var(--accent);
-    margin-bottom: 6pt;
-    text-transform: uppercase;
-  }
-
-  .contact {
-    font-family: var(--sans);
-    font-size: 9pt;
-    color: var(--text-secondary);
-    line-height: 1.7;
-  }
-
-  .contact a {
-    color: var(--accent);
-    text-decoration: none;
-  }
-
-  .contact .sep {
-    margin: 0 6pt;
-    color: var(--rule);
-  }
-
-  /* === SECTIONS === */
-  section {
-    margin-bottom: 14pt;
-  }
-
-  section h2 {
-    font-family: var(--sans);
-    font-size: 10.5pt;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--accent);
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 3pt;
-    margin-bottom: 8pt;
-  }
-
-  /* === RESEARCH INTERESTS === */
-  .research-interests p {
-    font-size: 10.5pt;
-    line-height: 1.55;
-    text-align: justify;
-    hyphens: auto;
-    color: var(--text);
-  }
-
-  /* === EDUCATION === */
-  .edu-entry {
-    margin-bottom: 7pt;
-  }
-
-  .edu-entry .degree {
-    font-weight: 600;
-    font-size: 11pt;
-  }
-
-  .edu-entry .institution {
-    font-style: italic;
-    color: var(--text-secondary);
-    font-size: 10.5pt;
-  }
-
-  .edu-entry .details {
-    font-size: 10pt;
-    color: var(--text-secondary);
-    margin-top: 1pt;
-  }
-
-  .edu-entry .github {
-    font-family: var(--sans);
-    font-size: 8.5pt;
-    margin-top: 1pt;
-  }
-
-  .edu-entry .github a {
-    color: var(--accent);
-    text-decoration: none;
-  }
-
-  /* === RESEARCH ENTRIES === */
-  .research-entry {
-    margin-bottom: 12pt;
-    page-break-inside: avoid;
-  }
-
-  .research-entry .title {
-    font-weight: 600;
-    font-size: 11pt;
-    color: var(--text);
-  }
-
-  .research-entry .tags {
-    font-family: var(--sans);
-    font-size: 8.5pt;
-    color: var(--text-light);
-    letter-spacing: 0.02em;
-    margin-top: 1pt;
-  }
-
-  .research-entry .github {
-    font-family: var(--sans);
-    font-size: 8.5pt;
-    margin-top: 1pt;
-  }
-
-  .research-entry .github a {
-    color: var(--accent);
-    text-decoration: none;
-  }
-
-  .research-entry ul {
-    margin: 4pt 0 0 16pt;
-    list-style: none;
-  }
-
-  .research-entry ul li {
-    font-size: 10pt;
-    line-height: 1.5;
-    margin-bottom: 2pt;
-    position: relative;
-    padding-left: 10pt;
-    color: var(--text);
-  }
-
-  .research-entry ul li::before {
-    content: "\2013";
-    position: absolute;
-    left: 0;
-    color: var(--text-light);
-  }
-
-  .research-entry .stack {
-    font-family: var(--sans);
-    font-size: 8.5pt;
-    color: var(--text-light);
-    margin-top: 2pt;
-    padding-left: 10pt;
-  }
-
-  /* === SKILLS === */
-  .skills-grid {
-    display: grid;
-    grid-template-columns: 110pt 1fr;
-    gap: 3pt 12pt;
-    font-size: 10pt;
-  }
-
-  .skills-grid .label {
-    font-family: var(--sans);
-    font-weight: 500;
-    font-size: 9pt;
-    color: var(--accent);
-    text-align: right;
-    padding-top: 1pt;
-  }
-
-  .skills-grid .value {
-    color: var(--text-secondary);
-    line-height: 1.5;
-  }
-
-  /* === PROFESSIONAL EXPERIENCE === */
-  .pro-entry {
-    margin-bottom: 6pt;
-  }
-
-  .pro-entry .role {
-    font-weight: 600;
-    font-size: 10.5pt;
-  }
-
-  .pro-entry .role .dates {
-    font-weight: 400;
-    color: var(--text-light);
-    float: right;
-    font-size: 10pt;
-  }
-
-  .pro-entry .desc {
-    font-size: 10pt;
-    color: var(--text-secondary);
-    margin-top: 1pt;
-    line-height: 1.45;
-  }
-
-  /* === MILITARY === */
-  .military-header {
-    font-weight: 600;
-    font-size: 10.5pt;
-  }
-
-  .military-header .dates {
-    font-weight: 400;
-    color: var(--text-light);
-    float: right;
-    font-size: 10pt;
-  }
-
-  .military-desc {
-    font-size: 10pt;
-    color: var(--text-secondary);
-    margin-top: 2pt;
-    line-height: 1.5;
-  }
-
-  section ul.military-bullets {
-    margin: 4pt 0 0 16pt;
-    list-style: none;
-  }
-
-  section ul.military-bullets li {
-    font-size: 10pt;
-    line-height: 1.5;
-    margin-bottom: 2pt;
-    position: relative;
-    padding-left: 10pt;
-    color: var(--text);
-  }
-
-  section ul.military-bullets li::before {
-    content: "\2013";
-    position: absolute;
-    left: 0;
-    color: var(--text-light);
-  }
-
-  /* === AWARDS / CERTS === */
-  .compact-list {
-    columns: 2;
-    column-gap: 24pt;
-    font-size: 10pt;
-    line-height: 1.6;
-  }
-
-  .compact-list li {
-    list-style: none;
-    padding-left: 12pt;
-    position: relative;
-    break-inside: avoid;
-    color: var(--text-secondary);
-  }
-
-  .compact-list li::before {
-    content: "\2022";
-    position: absolute;
-    left: 0;
-    color: var(--accent);
-  }
-
-  .single-col {
-    columns: 1;
-  }
-
-  /* === FOOTER === */
-  .languages {
-    font-size: 10pt;
-    color: var(--text-secondary);
-  }
-
-  .languages strong {
-    font-weight: 500;
-    color: var(--text);
-  }
-
-  .intl {
-    font-size: 9.5pt;
-    color: var(--text-light);
-    font-style: italic;
-    margin-top: 2pt;
-  }
-
-  /* Screen-only navigation */
-  .cv-nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(250, 249, 246, 0.95);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    padding: 12px 0;
-    margin: -0.7in -0.75in 24pt;
-    padding-left: 0.75in;
-    padding-right: 0.75in;
-    display: flex;
-    align-items: center;
-    gap: 24pt;
-    font-family: 'Space Grotesk', var(--sans);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    border-bottom: 1px solid #e8e8e8;
-  }
-
-  .cv-nav a {
-    color: #4b5a63;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-weight: 500;
-    transition: color 0.2s;
-  }
-
-  .cv-nav a:hover {
-    color: #587559;
-  }
-
-  .cv-nav .cv-nav-brand {
-    font-weight: 700;
-    color: #39464E;
-    letter-spacing: 0.08em;
-    margin-right: auto;
-  }
-
-  .skip-link {
-    position: absolute;
-    left: -9999px;
-    top: 0;
-    z-index: 1000;
-    padding: 10px 18px;
-    background: var(--accent);
-    color: #fff;
-    font-family: 'Space Grotesk', var(--sans);
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-    border-radius: 6px;
-  }
-
-  .skip-link:focus { left: 12px; top: 12px; }
-
-  @media print {
-    .cv-nav { display: none; }
-    .skip-link { display: none; }
-    body { padding: 0; margin: 0; }
-    h2 { break-after: avoid; }
-    .pro-entry, .edu-entry { break-inside: avoid; }
-  }
-  .research-entry .title .dates { float: right; font-weight: 400; color: var(--text-light); font-size: 0.95em; }
-</style>
-<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Anthony C. Perry",
-      "url": "https://aperry938.github.io/",
-      "jobTitle": "App developer",
-      "description": "Researcher and engineer working in human-AI interaction, AI safety, and adaptive learning systems. Founder of Meridian Labs.",
-      "alumniOf": [
-        {"@type": "CollegeOrUniversity", "name": "Western Governors University"},
-        {"@type": "CollegeOrUniversity", "name": "California Baptist University"},
-        {"@type": "CollegeOrUniversity", "name": "San Diego State University"}
-      ],
-      "worksFor": {"@type": "Organization", "name": "Meridian Labs", "url": "https://meridianlabs.us"},
-      "knowsAbout": ["Human-AI Interaction", "AI Safety", "Adaptive Learning Systems", "Confidence Calibration", "Psychometrics"],
-      "sameAs": [
-        "https://orcid.org/0009-0000-2598-1296",
-        "https://github.com/aperry938",
-        "https://www.linkedin.com/in/anthony-c-perry",
-        "https://meridianlabs.us"
-      ]
-    }
-    </script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-
-<nav class="cv-nav">
-    <a href="/" class="cv-nav-brand">A.P.</a>
-    <a href="/">Home</a>
-    <a href="/research.html">Research</a>
-    <a href="/about.html">About</a>
-    <a href="https://github.com/aperry938">GitHub</a>
-</nav>
-
-<main id="main">
-
-<p class="no-print" style="text-align:right;margin:0 0 1rem 0;"><a href="pdfs/perry-cv.pdf" download style="font-family:sans-serif;font-size:0.85rem;color:#587559;text-decoration:none;border:1px solid #587559;padding:0.4rem 0.9rem;border-radius:4px;">Download PDF</a></p>
-<header>
-  <h1>Anthony C. Perry, M.S.</h1>
-  <div class="contact">
-    <a href="#" class="email-link cv-email"></a><br>
-    <a href="https://github.com/aperry938">GitHub</a><span class="sep">|</span>
-    <a href="https://www.linkedin.com/in/anthony-c-perry">LinkedIn</a><span class="sep">|</span>
-    <a href="https://orcid.org/0009-0000-2598-1296">ORCID</a>
-  </div>
-</header>
-
-<section class="research-interests">
-  <h2>Research Interests</h2>
-  <p>Human&ndash;AI Interaction &middot; AI Safety &middot; Adaptive Learning Systems &middot; Human Subjects Research</p>
-</section>
-
-<section>
-  <h2>Manuscript</h2>
-  <div class="research-entry">
-    <div class="title">Perry, A. C. (2026). Judgment-Free but Not Risk-Free: How Perceived Emotional Safety with AI Companions Relates to Human Self-Disclosure and Help-Seeking.</div>
-    <div class="tags">Pre-registered study, N = 55 &middot; OSF: <a href="https://osf.io/5xzjs" style="color:var(--accent);text-decoration:none;">osf.io/5xzjs</a></div>
-  </div>
-
-</section>
-
-<section>
-  <h2>Education</h2>
-
-  <div class="edu-entry">
-    <div class="degree">Master of Science in Computer Science, AI/ML Concentration</div>
-    <div class="institution">Western Governors University &middot; 2026</div>
-    <div class="details">Coursework: Deep Learning, Advanced AI, Natural Language Processing, Machine Learning, AI&nbsp;&amp;&nbsp;ML Foundations, Applied Algorithms, Formal Languages, Computer Architecture</div>
-  </div>
-
-  <div class="edu-entry">
-    <div class="degree">Master of Science in Kinesiology</div>
-    <div class="institution">California Baptist University &middot; 2019 &middot; GPA: 3.87/4.00</div>
-    <div class="details">Thesis Proposal: <em>Effects of Yoga on Injuries Associated with Long-Distance Running</em></div>
-  </div>
-
-  <div class="edu-entry">
-    <div class="degree">Bachelor of Science in Kinesiology</div>
-    <div class="institution">San Diego State University &middot; 2018 &middot; GPA: 3.56/4.00</div>
-    <div class="details">Cum Laude &middot; Distinction in Kinesiology &middot; Dean&rsquo;s List</div>
-  </div>
-</section>
-
-<section>
-  <h2>Research and Projects</h2>
-  <div class="research-entry">
-    <div class="title">Pre-registered study of AI use and self-disclosure <span class="dates">2026</span></div>
-    <ul>
-      <li>Designed, pre-registered (OSF osf.io/5xzjs) and ran a study (N = 55) comparing AI users and non-users on validated measures (Self-Disclosure Index, PRCA-12) plus two original psychometric scales with acceptable reliability</li>
-      <li>AI users were far more willing to self-disclose to a new acquaintance (d = 1.08), and 57% said they had sought professional help for something first raised with AI</li>
-    </ul>
-  </div>
-
-  <div class="research-entry">
-    <div class="title">Meridian Labs, adaptive learning platform <span class="dates">2025&ndash;present</span></div>
-    <div class="github"><a href="https://meridianlabs.us">meridianlabs.us</a></div>
-    <ul>
-      <li>Built and run an exam-preparation platform of 28 apps on iOS and Android across four certification fields, 75,000+ practice questions</li>
-      <li>Designed the adaptive engine, which weights each answer by the learner&rsquo;s stated confidence to set review intervals and surface confident errors, with spaced repetition, misconception detection and timed exam practice</li>
-      <li>Built and maintain the whole platform alone, with heavy use of large language models for code and content generation</li>
-    </ul>
-  </div>
-
-  <div class="research-entry">
-    <div class="title">ZENith, real-time yoga-form feedback <span class="dates">2025</span></div>
-    <div class="github"><a href="https://github.com/aperry938/zenith-mvp">github.com/aperry938/zenith-mvp</a></div>
-    <ul>
-      <li>Built a webcam yoga-form checker on MediaPipe pose estimation with 30 hand-designed joint-angle features, which classify 10 poses as accurately as 132 raw landmarks</li>
-      <li>Trained a variational autoencoder on correct form to separate good from poor form in a 100-video self-recorded dataset (98 used after quality screening); no external raters yet</li>
-    </ul>
-  </div>
-
-  <div class="research-entry">
-    <div class="title">Master&rsquo;s thesis proposal on yoga and overuse injury in distance runners <span class="dates">2018</span></div>
-    <div class="github"><a href="/pdfs/perry-cbu-research-proposal-2019.pdf" target="_blank" rel="noopener noreferrer">View Thesis Proposal (PDF)</a></div>
-    <ul>
-      <li>Proposed a two-arm randomized controlled trial (N=50; 25 experimental, 25 control) with 12-week Hatha Yoga intervention to investigate overuse injury prevention in distance runners aged 22&ndash;35 with marathon experience</li>
-      <li>Conducted a literature review of 20 peer-reviewed articles spanning biomechanics, neuromuscular physiology, and motor control</li>
-      <li>Developed a multimodal data collection protocol integrating EMG, goniometry, postural analysis (Kent Grid), standardized ROM tests (Thomas, Ober&rsquo;s, SLR), and the Oslo Sports Trauma Research Center Overuse Injury Questionnaire</li>
-      <li>Prepared full IRB submission with block randomization stratified by sex, allocation concealment, informed consent, and ethical oversight protocols per 45&nbsp;C.F.R.&nbsp;46</li>
-      <li>Formulated statistical analysis plan: 2&times;2 mixed-design ANOVA with a priori power analysis (G*Power, f=0.25, &alpha;=0.05, power=0.80), intent-to-treat with multiple imputation, and Bonferroni correction for family-wise error control</li>
-    </ul>
-  </div>
-
-</section>
-
-<section>
-  <h2>Technical Skills</h2>
-  <div class="skills-grid">
-    <div class="label">Research methods</div>
-    <div class="value">Pre-registration (OSF), online survey design and recruitment (Prolific), scale development and reliability, Welch&rsquo;s t-tests, ANCOVA, correlation and regression, Steiger&rsquo;s test, reflexive thematic analysis; randomized controlled trial design (proposal)</div>
-
-    <div class="label">Tools</div>
-    <div class="value">Python (pandas, SciPy, statsmodels, matplotlib), LaTeX, Git</div>
-
-    <div class="label">Engineering</div>
-    <div class="value">TypeScript and React apps for iOS and Android (Capacitor), MediaPipe pose estimation, large-language-model APIs</div>
-  </div>
-</section>
-
-<section>
-  <h2>Professional Experience</h2>
-
-  <div class="pro-entry">
-    <div class="role">Founder, Meridian Labs <span class="dates">2025&ndash;present</span></div>
-    <div class="desc">Exam-preparation apps for professional certifications on iOS and Android (28 apps), built on one confidence-weighted engine, with heavy use of large language models for code and content.</div>
-  </div>
-
-  <div class="pro-entry">
-    <div class="role">Project lead, community project on the Solana blockchain, self-employed <span class="dates">2024&ndash;present</span></div>
-    <div class="desc">Founded and ran the project: partnerships, recruitment, exchange listings, compliance, marketing and community.</div>
-  </div>
-
-  <div class="pro-entry">
-    <div class="role">Node administrator, StrongBlock <span class="dates">2021&ndash;2022</span></div>
-    <div class="desc">Ran and maintained Ethereum and Polygon network nodes.</div>
-  </div>
-
-  <div class="pro-entry">
-    <div class="role">Independent analyst, self-employed <span class="dates">2017&ndash;2024</span></div>
-    <div class="desc">Research on emerging blockchain technologies (decentralised finance, DAOs, cross-border payments) and the behaviour of their users, informing investment decisions in digital assets.</div>
-  </div>
-
-</section>
-
-<section>
-  <h2>Military Service</h2>
-  <div class="military-header">C-17 Aircraft Loadmaster, 21st Airlift Squadron, U.S. Air Force, Travis AFB, CA <span class="dates">2010&ndash;2014</span></div>
-  <div class="military-desc">Senior Airman (E-4) &middot; 60th Air Mobility Wing &middot; Honorable Discharge</div>
-  <ul class="military-bullets">
-    <li>Completed 455 airlift sorties and 1,977 flight hours in the C-17 Globemaster III across Operations Enduring Freedom, Iraqi Freedom, and New Dawn, with the majority of missions supporting active combat theater operations</li>
-    <li>Transported 9,400 passengers and 13.5 million pounds of cargo across aeromedical evacuation, presidential support, and humanitarian relief missions worldwide</li>
-    <li>Executed humanitarian airlift operations during Hurricane Sandy disaster response (2012), supporting relief efforts for the Eastern Seaboard</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Honors &amp; Awards</h2>
-  <ul class="compact-list">
-    <li>Air Medal</li>
-    <li>Humanitarian Service Medal</li>
-    <li>Air Force Achievement Medal</li>
-    <li>Meritorious Unit Award; Outstanding Unit Award (OLC)</li>
-    <li>Cum Laude, Distinction in Kinesiology (SDSU)</li>
-    <li>Dean&rsquo;s List (SDSU)</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Selected Certifications</h2>
-  <ul class="compact-list">
-    <li>AWS Certified Machine Learning Engineer &ndash; Associate (MLA-C01)</li>
-    <li>Google Cloud Certified &mdash; Generative AI Leader</li>
-    <li>IBM Generative AI Engineering Professional Certificate</li>
-    <li>Discrete Mathematics Specialization (UC San Diego)</li>
-    <li>Google Cybersecurity Professional Certificate</li>
-    <li>NSCA Certified Strength &amp; Conditioning Specialist</li>
-    <li>Registered Yoga Teacher &mdash; 500 Hour (Yoga Alliance)</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Languages</h2>
-  <div class="languages">
-    <strong>English</strong> (native) &middot;
-    <strong>German</strong> (native) &middot;
-    <strong>Spanish</strong> (fluent)
-  </div>
-</section>
-
-<section>
-  <h2>References</h2>
-  <div class="languages">Available upon request.</div>
-</section>
-
-</main>
-
-<script>(function(){var u='anthonycperry21',d='gmail.com',e=u+'@'+d;document.querySelectorAll('.email-link').forEach(function(a){a.href='mai'+'lto:'+e;if(a.classList.contains('cv-email'))a.textContent=e;});})();</script>
-</body>
-</html>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="pages.css">
+</head><body class="cv"><a class="skip" href="#main">Skip to the text</a><nav aria-label="Main"><div class="w"><a href="index.html" aria-label="Anthony C. Perry, start page"><svg class="seal" viewBox="0 0 64 64" role="img" aria-label="Seal with the initials A P"><path d="M4 3.5 33 2.6 60.5 4 61.4 31 60 60.6 30 61.5 3.2 60 2.6 32Z" fill="var(--pine)"/><path d="M8 8H56V56H8Z" fill="none" stroke="var(--paper)" stroke-width="1.4"/><text x="32" y="42.5" text-anchor="middle" font-family="Shippori Mincho,Georgia,serif" font-weight="500" font-size="28" letter-spacing="-1.5" fill="var(--paper)">AP</text></svg></a><div><a href="index.html#work">Work</a><a href="index.html#research">Research</a><a href="index.html#background">Background</a><a href="cv.html" aria-current="page">CV</a></div></div></nav>
+<div class="w"><main id="main">
+<header class="top"><h1>Anthony C. Perry</h1>
+<p class="links who"><a class="email-link" data-show href="#main">Email</a><noscript><span>anthonycperry21 (at) gmail.com</span></noscript><a href="index.html" class="site">aperry938.github.io</a><a href="https://orcid.org/0009-0000-2598-1296">ORCID <span class="only-print">0009-0000-2598-1296</span></a><a href="https://www.linkedin.com/in/anthony-c-perry">LinkedIn</a><a href="https://github.com/aperry938"><span class="only-screen">GitHub</span><span class="only-print">github.com/aperry938</span></a></p>
+<p class="links get"><a href="pdfs/perry-cv.pdf">This CV as a PDF</a></p></header>
+
+<section><h2>Research interests</h2><div class="t"><p>How AI, as it becomes part of daily life, changes the way people communicate and relate to each other. <span class="nowrap">Human-AI</span> interaction, adaptive learning systems, research with human participants.</p></div></section>
+
+<section><h2>Education</h2><div class="t">
+<article><h3>Master of Science in Computer Science<span>2026</span></h3><p class="m">Western Governors University. Concentration: AI and Machine Learning</p><p>Coursework: Deep Learning, Advanced AI, Natural Language Processing, Machine Learning, AI and ML Foundations, Applied Algorithms, Formal Languages, Computer Architecture</p></article>
+<article><h3>Master of Science in Kinesiology<span>2019</span></h3><p class="m">California Baptist University. GPA 3.87 of 4.00</p><p>Thesis proposal: Effects of Yoga on Injuries Associated with Long-Distance Running</p></article>
+<article><h3>Bachelor of Science in Kinesiology<span>2018</span></h3><p class="m">San Diego State University. GPA 3.56 of 4.00</p><p>Cum laude, Distinction in Kinesiology, Dean’s List</p></article></div></section>
+
+<section><h2>Manuscript</h2><div class="t">
+<article><p>Perry, A. C. (2026). <i>Judgment-Free but Not Risk-Free: How Perceived Emotional Safety with AI Companions Relates to Human Self-Disclosure and Help-Seeking.</i></p><p class="m">Unpublished manuscript. Pre-registered study, N = 55. Registration: <a href="https://osf.io/5xzjs">osf.io/5xzjs</a></p></article>
+</div></section>
+
+<section class="long"><h2>Research and projects</h2><div class="t">
+<article><h3>Pre-registered study of AI use and self-disclosure<span>2026</span></h3><p class="m"><a href="survey-study.html">About the study</a></p><ul>
+<li>Designed, pre-registered, and ran a study (N = 55) comparing people who talk to AI about personal matters with people who use no AI chatbots, on validated measures (Self-Disclosure Index, <span class="nowrap">PRCA-12</span>) and two newly developed scales (α = .81 and .86)</li>
+<li>Those who talk to AI reported greater willingness to open up to a new acquaintance: d = 1.08, or 0.87 under the stricter pre-registered exclusions. 57% said they had later sought professional help for something first raised with AI (48% under the stricter ones)</li>
+<li>The sample was small and unbalanced by country, and a survey like this shows a difference, not its cause</li></ul></article>
+
+<article><h3>Meridian Labs, adaptive learning platform<span>2025 to present</span></h3><p class="m row"><a href="meridian-labs.html">How the engine works</a><a href="https://meridianlabs.us">meridianlabs.us</a></p><ul>
+<li>Designed the architecture, the learning algorithms, and the multi-agent pipeline that builds, verifies, and audits 32 exam-preparation apps in four fields, with 88,000+ practice questions, all on one engine</li>
+<li>The engine uses the learner’s stated confidence in each answer to set review intervals and to bring confident errors back first, with spaced repetition, misconception detection, and timed exam practice</li></ul></article>
+<article><h3>ZENith, feedback on yoga form through a webcam<span>2025</span></h3><p class="m row"><a href="zenith.html">About ZENith</a><a href="https://github.com/aperry938/zenith-mvp">github.com/aperry938/zenith-mvp</a></p><ul>
+<li>Built on MediaPipe pose estimation with 30 hand-designed biomechanical features, which classify 10 poses as accurately as 132 raw landmark values</li>
+<li>Trained a variational autoencoder on correct form to separate good from poor form, on 98 recordings of a single participant (the author); no external raters yet</li></ul></article>
+<article><h3>Master’s thesis proposal on yoga and overuse injury in distance runners<span>2018</span></h3><p class="m"><a href="pdfs/perry-cbu-research-proposal-2019.pdf">Thesis proposal, PDF</a> (2018; randomization procedure and analysis plan added in 2026)</p><ul>
+<li>Proposed a two-arm randomized controlled trial (25 and 25 experienced marathon runners aged 22 to 35) of a 12-week Hatha yoga program for the prevention of overuse injury, with a literature review of 20 articles</li>
+<li>Planned the measurements (EMG, goniometry, postural analysis, range of motion, pain and overuse injury questionnaires) and wrote the section on ethics review, informed consent, and confidentiality (45 CFR 46)</li></ul></article></div></section>
+
+<section><h2>Methods and tools</h2><div class="t"><dl class="facts">
+<dt>Research methods</dt><dd>Pre-registration (OSF), online survey design and recruitment (Prolific), scale development and reliability, Welch’s t-tests, ANCOVA, correlation and regression, Steiger’s test, reflexive thematic analysis; randomized controlled trial design (proposal)</dd>
+<dt>Tools</dt><dd>Python (pandas, SciPy, statsmodels, matplotlib), LaTeX, Git</dd>
+<dt>Engineering</dt><dd>TypeScript and React apps for iOS and Android (Capacitor), MediaPipe pose estimation, large-language-model APIs</dd></dl></div></section>
+
+<section><h2>Professional experience</h2><div class="t">
+<article><h3>Founder, Meridian Labs<span>2025 to present</span></h3><p>Exam-preparation apps for professional certifications on iOS and Android: 32 apps on one <span class="nowrap">confidence-weighted</span> engine.</p></article>
+<article><h3>Independent analyst, self-employed<span>2017 to 2024</span></h3><p>Research on emerging blockchain technologies (decentralized finance, DAOs, cross-border payments) and the behavior of their users, informing investment decisions in digital assets.</p></article></div></section>
+
+<section><h2>Military service</h2><div class="t">
+<article><h3>C-17 Aircraft Loadmaster, U.S. Air Force<span>2010 to 2014</span></h3><p class="m">21st Airlift Squadron, 60th Air Mobility Wing, Travis Air Force Base, California. Senior Airman (E-4). Honorable Discharge</p><ul>
+<li>Completed 455 airlift sorties and 1,977 flight hours in the C-17 Globemaster III across Operations Enduring Freedom, Iraqi Freedom, and New Dawn, with the majority of missions supporting active combat theater operations</li>
+<li>Transported 9,400 passengers and 13.5 million pounds of cargo across aeromedical evacuation, presidential support, and humanitarian relief missions worldwide</li>
+<li>Executed humanitarian airlift operations during Hurricane Sandy disaster response (2012), supporting relief efforts for the Eastern Seaboard</li></ul></article></div></section>
+
+<section><h2>Honors and awards</h2><div class="t"><ul class="plain">
+<li>Air Medal, Air Force Achievement Medal, Humanitarian Service Medal</li>
+<li>Meritorious Unit Award; Outstanding Unit Award with one oak leaf cluster</li></ul></div></section>
+
+<section><h2>Certifications</h2><div class="t"><ul class="plain">
+<li>AWS Certified Machine Learning Engineer, Associate (MLA-C01); Google Cloud Certified Generative AI Leader</li>
+<li>IBM Generative AI Engineering; Discrete Mathematics Specialization (UC San Diego); Google Cybersecurity</li></ul></div></section>
+
+<section><h2>Languages</h2><div class="t"><p>German and English (bilingual), Spanish (fluent)</p></div></section>
+</main><footer><svg class="seal" viewBox="0 0 64 64" role="img" aria-label="Seal with the initials A P"><path d="M4 3.5 33 2.6 60.5 4 61.4 31 60 60.6 30 61.5 3.2 60 2.6 32Z" fill="var(--pine)"/><path d="M8 8H56V56H8Z" fill="none" stroke="var(--paper)" stroke-width="1.4"/><text x="32" y="42.5" text-anchor="middle" font-family="Shippori Mincho,Georgia,serif" font-weight="500" font-size="28" letter-spacing="-1.5" fill="var(--paper)">AP</text></svg><p>© 2026 Anthony C. Perry</p></footer></div><script>(function(){var u='anthonycperry21',d='gmail.com';document.querySelectorAll('.email-link').forEach(function(a){a.href='mailto:'+u+'@'+d;if(a.hasAttribute('data-show'))a.textContent=u+'@'+d})})()</script>
+</body></html>

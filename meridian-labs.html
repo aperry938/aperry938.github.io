@@ -1,208 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meridian Labs · Anthony C. Perry</title>
-    <meta name="description" content="Meridian Labs: 28 exam-prep apps and 75,000+ practice questions on an adaptive engine that weights each answer by the learner's stated confidence.">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="Meridian Labs · Anthony C. Perry">
-    <meta property="og:description" content="Meridian Labs: 28 exam-prep apps and 75,000+ practice questions on an adaptive engine that weights each answer by the learner's stated confidence.">
-    <meta property="og:image" content="https://aperry938.github.io/images/og-card.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Anthony C. Perry — Human-AI Interaction, AI Safety, Adaptive Learning Systems">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:url" content="https://aperry938.github.io/meridian-labs.html">
-    <link rel="icon" type="image/png" href="favicon-32.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#FAF9F6">
-    <link rel="canonical" href="https://aperry938.github.io/meridian-labs.html">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f1f2ec">
+<title>Meridian Labs: how the engine works</title>
+<meta name="darkreader-lock"><meta name="color-scheme" content="only light">
+<meta name="description" content="32 exam-preparation apps on one engine. How it decides when a question returns, what it does with a learner’s confidence, and how every question is checked.">
+<link rel="canonical" href="https://aperry938.github.io/meridian-labs.html">
+<link rel="icon" type="image/png" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Anthony C. Perry"><meta property="og:title" content="Meridian Labs: how the engine works"><meta property="og:description" content="32 exam-preparation apps on one engine. How it decides when a question returns, what it does with a learner’s confidence, and how every question is checked."><meta property="og:url" content="https://aperry938.github.io/meridian-labs.html">
+<meta property="og:image" content="https://aperry938.github.io/images/og-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="An open brush circle in ink and green beside the name Anthony C. Perry"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="pages.css">
+</head><body><a class="skip" href="#main">Skip to the text</a><nav aria-label="Main"><div class="w"><a href="index.html" aria-label="Anthony C. Perry, start page"><svg class="seal" viewBox="0 0 64 64" role="img" aria-label="Seal with the initials A P"><path d="M4 3.5 33 2.6 60.5 4 61.4 31 60 60.6 30 61.5 3.2 60 2.6 32Z" fill="var(--pine)"/><path d="M8 8H56V56H8Z" fill="none" stroke="var(--paper)" stroke-width="1.4"/><text x="32" y="42.5" text-anchor="middle" font-family="Shippori Mincho,Georgia,serif" font-weight="500" font-size="28" letter-spacing="-1.5" fill="var(--paper)">AP</text></svg></a><div><a href="index.html#work">Work</a><a href="index.html#research">Research</a><a href="index.html#background">Background</a><a href="cv.html">CV</a></div></div></nav>
+<div class="w"><main id="main">
+<header class="top two"><div><h1>Meridian Labs</h1><p class="sub">Founder, 2025 to present</p>
+<p class="lead">32 exam-preparation apps with 88,000+ practice questions, all on one engine.</p></div>
+<figure class="still"><img src="images/circle.webp" width="977" height="951" alt="An open brush circle in black ink and dark green, made of thousands of fine strands"><figcaption>One brush stroke, made of more than 88,000 practice questions. On the <a href="index.html#work">start page</a> you can zoom into it.</figcaption></figure></header>
 
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-inner">
-            <a href="/" class="nav-brand">A.P.</a>
-            <ul class="nav-links">
-                <li><a href="/research.html">Research</a></li>
-                <li><a href="/about.html">About</a></li>
-                <li><a href="/cv.html">CV</a></li>
-            </ul>
-            <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </nav>
+<section><h2>The apps</h2><div class="t"><p>They prepare for exams in IT, health care, beauty, and the trades and professions. A multi-agent pipeline builds, verifies, and audits them. I used them to prepare for two of my own certifications: AWS Machine Learning Engineer and Google Cloud Generative AI Leader.</p>
+<p>Every app improves the others. What I learn on one goes into all of them, and by the time they are level, the next round has begun.</p>
+<p class="links"><a href="https://meridianlabs.us">meridianlabs.us</a></p></div></section>
 
-    <!-- Mobile menu overlay -->
-    <div class="mobile-menu" aria-hidden="true" role="dialog" aria-label="Navigation menu">
-        <ul class="mobile-menu-links">
-            <li><a href="/research.html">Research</a></li>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/cv.html">CV</a></li>
-        </ul>
-    </div>
+<section id="engine"><h2>The engine</h2><div class="t"><h3>Right or wrong, sure or unsure</h3>
+<p>A learner answers a question by swiping: to the right when sure, to the left when unsure. There is no default, so nobody can skip the question of whether they know. Both parts of the answer decide what happens next.</p>
+<h3>When a question returns</h3>
+<p>Every question has a level from 0 to 5 for each learner. The level sets the wait.</p>
+<table class="days"><thead><tr><th scope="col">Level</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th></tr></thead><tbody><tr><th scope="row">Days until it returns</th><td>0</td><td>1</td><td>3</td><td>7</td><td>14</td><td>30</td></tr></tbody></table>
+<p>A right answer moves a question up one level. A wrong answer moves it down two. A wrong answer the learner was sure of moves it down three. Such a question is marked as a misconception. It comes first among the mistakes to review, and stays marked until it has been answered right three times in a row.</p>
+<p>The review holds only what is due, at most 30 questions at a time. In the daily session 60% of the questions come from weak areas, 30% from medium ones, and 10% from strong ones.</p>
+<h3>What the learner is told</h3>
+<p>A confidence score shows how well being sure and being right go together. A wrong answer the learner was sure of costs the most, and older answers count for less.</p>
+<p>A readiness score combines accuracy, coverage of the exam’s topics, confidence, and steady study. It stays hidden until a fifth of the questions have been answered. Four levels of practice tests lead up to the format of the real exam.</p>
+<p>All of these are fixed rules that can be read and checked. The apps work without a connection, and a learner’s progress stays on the phone.</p></div></section>
 
-    <main id="main">
+<section id="evidence"><h2>What it rests on</h2><div class="t"><p>The rules build on published findings: that what is practiced at intervals is remembered longer than what is practiced in one block, that learners often overestimate what they know, and that errors made with high confidence are corrected more readily once the right answer is shown. The numbers in the rules are my own design.</p>
+<ul class="refs">
+<li>Butterfield, B. and Metcalfe, J. (2001). Errors committed with high confidence are hypercorrected. <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, 27(6).</li>
+<li>Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. and Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. <i>Psychological Bulletin</i>, 132(3).</li>
+<li>Dunlosky, J. and Rawson, K. A. (2012). Overconfidence produces underachievement: Inaccurate self evaluations undermine students’ learning and retention. <i>Learning and Instruction</i>, 22(4).</li>
+<li>Karpicke, J. D. and Bauernschmidt, A. (2011). Spaced retrieval: Absolute spacing enhances learning regardless of relative spacing. <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, 37(5).</li>
+<li>Koriat, A. and Bjork, R. A. (2005). Illusions of competence in monitoring one’s knowledge during study. <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, 31(2).</li></ul></div></section>
 
-    <!-- Article Header -->
-    <header class="article-header container">
-        <h1 class="font-technical">Designing a Metacognitive Learning Engine</h1>
-        <p class="article-meta"><span>January 2026</span></p>
-    </header>
-
-    <!-- Article Body -->
-    <section class="bio-section">
-        <div class="container">
-            <div class="bio-content">
-
-                <div class="bio-block fade-in">
-                    <p class="bio-lead">Confidence calibration, spaced repetition, and misconception detection &mdash; a deterministic learning engine powering confidence-calibrated exam prep.</p>
-                </div>
-
-                <!-- Section 1: The Question -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Question</h2>
-                    <p>The evidence base for how humans acquire and retain knowledge is remarkably well-established. Ebbinghaus established the forgetting curve in 1885. Bjork&rsquo;s work on desirable difficulties has been replicated for decades. Koriat&rsquo;s research on metacognitive monitoring (the accuracy of people&rsquo;s confidence judgments about their own knowledge) has produced a substantial literature. Yet the study tools most people use ignore nearly all of it.</p>
-                    <p>The typical exam-prep app is a flashcard deck with a progress bar. It treats all correct answers as equal, all wrong answers as equal, and confidence as irrelevant. It cannot distinguish between a learner who guessed correctly and one who knew the material. It cannot detect that a student is systematically overconfident in one domain and underconfident in another. It has no model of the learner at all.</p>
-                    <p>The question that launched Meridian Labs was deceptively simple: <em>what would a study system look like if it actually used what cognitive science knows about learning?</em></p>
-                </div>
-
-                <!-- Section 2: The Approach -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Approach</h2>
-                    <p>The first design decision was the most consequential: deterministic heuristics over machine learning. Three considerations motivated this choice.</p>
-                    <p>First, <em>interpretability</em>. When a learner asks &ldquo;why is the system showing me this question?&rdquo; the answer should be traceable. A spaced repetition interval driven by a transparent formula can be explained; a neural network&rsquo;s recommendation cannot, at least not to the person using it. For a system designed to build metacognitive awareness, opacity defeats the purpose.</p>
-                    <p>Second, <em>cold-start viability</em>. ML-based adaptive systems need substantial interaction data before they can personalize effectively. A learner preparing for an exam in two weeks cannot wait for the model to converge. The engine needed to make intelligent decisions from the first question.</p>
-                    <p>Third, <em>the research literature already provides the parameters</em>. Butterfield and Metcalfe (2001) demonstrated that high-confidence errors produce stronger hypercorrection effects&mdash;when you&rsquo;re certain you&rsquo;re right and discover you&rsquo;re wrong, the correction is more durable than for low-confidence errors. This finding maps directly to a scoring function. A confident-wrong response receives a &minus;5 penalty; a tentative-wrong response receives &minus;2. The asymmetry is not a design whim&mdash;it is a translation of empirical findings into arithmetic.</p>
-
-                    <blockquote class="pull-quote fade-in">
-                        The system penalizes confident errors 2.5&times; more harshly than tentative errors in its spaced repetition scheduling. This is not a tuning parameter. It reflects the finding that confident errors are the most dangerous form of ignorance, precisely because the learner has no reason to revisit them.
-                    </blockquote>
-
-                    <p>The confidence matrix produces four outcomes per question: confident-correct (+3), confident-wrong (&minus;5), tentative-correct (+1), and tentative-wrong (&minus;2). This four-outcome model is the atomic unit of the entire engine. Every downstream system (mastery levels, spaced repetition intervals, exam readiness scores, misconception detection) builds on it.</p>
-                </div>
-
-                <!-- Section 3: The Architecture -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">The Architecture</h2>
-                    <p>The engine has four interlocking systems, each grounded in a different strand of the cognitive science literature.</p>
-
-                    <p><strong>1. Six-Level Mastery System.</strong> Rather than a binary known/unknown state, the engine tracks mastery across six levels: Novice, Beginner, Intermediate, Proficient, Advanced, and Expert. Transitions require sustained performance, not single correct answers. Demotion is asymmetric: dropping a level is easier than gaining one, reflecting the established finding that skill regression is faster than skill acquisition (Bjork &amp; Bjork, 1992). Each level maps to a spaced repetition interval: Novice items resurface within hours, Expert items after weeks.</p>
-
-                    <p><strong>2. Four-Factor Exam Readiness.</strong> A single &ldquo;percent correct&rdquo; metric is nearly useless for predicting exam performance. The engine computes readiness from four weighted factors: mastery distribution (35%), recent accuracy trend (30%), coverage breadth (15%), and confidence calibration accuracy (20%). The weights are non-linear; high mastery with poor calibration still produces a moderate readiness score, because the learner doesn&rsquo;t yet know what they don&rsquo;t know.</p>
-
-                    <p><strong>3. Misconception Detection.</strong> When a learner answers the same question wrong twice with high confidence, the engine flags a <em>misconception</em>, a stable, incorrect mental model that passive review will not correct. Misconception items receive 4&times; scheduling priority, forcing active confrontation. Resolution requires three consecutive correct answers, not just one. This is grounded in the conceptual change literature: misconceptions are resistant to instruction because they are internally coherent (Vosniadou, 1994). A single correction rarely dislodges them.</p>
-
-                    <p><strong>4. Bloom&rsquo;s Taxonomy Practice Tests.</strong> The engine generates practice exams at four cognitive levels, progressively increasing from recall to application to analysis to evaluation. This is not a difficulty slider; it is a structured progression through Bloom&rsquo;s taxonomy that mirrors how expert knowledge is actually organized. A learner who can recall a fact but cannot apply it in a novel scenario has not mastered it in any meaningful sense.</p>
-
-                    <p>These systems interact. A misconception detected during practice testing adjusts both mastery level and exam readiness. A strong confidence calibration score can partially offset lower raw accuracy in the readiness calculation, because a well-calibrated learner knows where to focus. The engine embeds a theory of learning, not just a set of features.</p>
-                </div>
-
-                <!-- Section 4: What I Learned -->
-                <div class="bio-block fade-in">
-                    <h2 class="font-technical">What I Learned</h2>
-                    <p>Building twenty-eight production apps using frontier AI tools across the full development lifecycle (content generation, code architecture, testing, deployment, iteration) produced an unintentional research artifact. The process itself became a case study in human-AI collaboration at a scale that is only recently feasible.</p>
-                    <p>The cognitive science grounding is real, but the validation is incomplete. The algorithms are derived from peer-reviewed findings, the architecture makes principled decisions, and the system demonstrably behaves differently from a naive flashcard app. But the controlled experiments have not been run. There is no A/B test comparing this engine against a baseline with matched content and different scheduling algorithms. There is no longitudinal study tracking exam outcomes.</p>
-                    <p>The platform exists. The instrumentation is built. The question is no longer &ldquo;can cognitive science principles be translated into software?&rdquo; but &ldquo;do they produce measurably better learning outcomes when they are?&rdquo; That experiment remains to be run.</p>
-
-                    <blockquote class="pull-quote fade-in">
-                        The most valuable output may not be the engine itself but the experimental platform it created. Twenty-eight apps across four certification domains, with 75,000+ questions instrumented for confidence tracking, mastery progression, and misconception detection. A dataset waiting for a hypothesis.
-                    </blockquote>
-
-                    <p>Orchestrating large language models across research, content generation, architecture, and testing required a kind of metacognitive discipline, constantly evaluating what the AI could handle reliably and what required human judgment. Building a system designed to develop metacognitive skills in learners demanded developing those same skills in the builder.</p>
-                </div>
-
-                <!-- References -->
-                <div class="article-references fade-in">
-                    <h2 class="font-technical">References</h2>
-                    <ol>
-                        <li>Ebbinghaus, H. (1885). <em>&Uuml;ber das Ged&auml;chtnis: Untersuchungen zur experimentellen Psychologie.</em> Leipzig: Duncker &amp; Humblot.</li>
-                        <li>Bjork, R. A., &amp; Bjork, E. L. (1992). A new theory of disuse and an old theory of stimulus fluctuation. In A. Healy et al. (Eds.), <em>From learning processes to cognitive processes: Essays in honor of William K. Estes</em> (Vol. 2, pp. 35&ndash;67). Erlbaum.</li>
-                        <li>Koriat, A. (1997). Monitoring one&rsquo;s own knowledge during study: A cue-utilization approach to judgments of learning. <em>Journal of Experimental Psychology: General, 126</em>(4), 349&ndash;370.</li>
-                        <li>Butterfield, B., &amp; Metcalfe, J. (2001). Errors committed with high confidence are hypercorrected. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition, 27</em>(6), 1491&ndash;1494.</li>
-                        <li>Vosniadou, S. (1994). Capturing and modeling the process of conceptual change. <em>Learning and Instruction, 4</em>(1), 45&ndash;69.</li>
-                        <li>Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., &amp; Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. <em>Psychological Bulletin, 132</em>(3), 354&ndash;380.</li>
-                        <li>Meichenbaum, D. (1985). <em>Stress Inoculation Training.</em> Pergamon Press.</li>
-                        <li>Bloom, B. S. (Ed.). (1956). <em>Taxonomy of Educational Objectives: The Classification of Educational Goals. Handbook I: Cognitive Domain.</em> David McKay.</li>
-                    </ol>
-                </div>
-
-                <!-- Article Navigation -->
-                <nav class="article-nav fade-in">
-                    <a href="/survey-study.html">AI &amp; Human Communication</a>
-                    <a href="/interactive-ai-map.html">Next: Interactive AI Map</a>
-                </nav>
-
-            </div>
-        </div>
-    </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <h2 class="font-technical footer-heading">Get in Touch</h2>
-            <a href="#" class="btn-primary font-technical email-link">Send Email</a>
-            <p class="footer-location">Wellington, New Zealand</p>
-            <div class="footer-links">
-                <a href="https://orcid.org/0009-0000-2598-1296">ORCID</a>
-                <a href="https://www.linkedin.com/in/anthony-c-perry">LinkedIn</a>
-                <a href="https://github.com/aperry938">GitHub</a>
-            </div>
-            <p class="footer-copy">&copy; 2026 Anthony C. Perry</p>
-        </div>
-    </footer>
-
-    <script>
-    (function() {
-        if (!('IntersectionObserver' in window)) return;
-        var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.fade-in').forEach(function(el) {
-            observer.observe(el);
-        });
-    })();
-    (function(){var u='anthonycperry21',d='gmail.com',e=u+'@'+d;document.querySelectorAll('.email-link').forEach(function(a){a.href='mai'+'lto:'+e;if(a.classList.contains('cv-email'))a.textContent=e;});})();
-    /* Mobile Hamburger Menu */
-    (function() {
-        var hamburger = document.querySelector('.nav-hamburger');
-        var mobileMenu = document.querySelector('.mobile-menu');
-        if (!hamburger || !mobileMenu) return;
-        function toggleMenu() {
-            var isOpen = document.body.classList.toggle('menu-open');
-            hamburger.setAttribute('aria-expanded', isOpen);
-            mobileMenu.setAttribute('aria-hidden', !isOpen);
-        }
-        hamburger.addEventListener('click', toggleMenu);
-        mobileMenu.querySelectorAll('a').forEach(function(link) {
-            link.addEventListener('click', function() {
-                document.body.classList.remove('menu-open');
-                hamburger.setAttribute('aria-expanded', 'false');
-                mobileMenu.setAttribute('aria-hidden', 'true');
-            });
-        });
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && document.body.classList.contains('menu-open')) {
-                toggleMenu();
-                hamburger.focus();
-            }
-        });
-    })();
-    </script>
-</body>
-</html>
+<section id="checks"><h2>How a question is checked</h2><div class="t"><p>Each app starts from the exam body’s own documents. Changed questions are verified blind: an independent pass that had no part in writing them answers them without the key.</p>
+<p>Two results. In one app, two independent blind checks each got 1,322 of 1,325 questions right. Their misses pointed to five questions with a second answer that could be defended, and all five were fixed before the release. For another app, 16,000 complete practice tests were simulated. One of them held two questions that gave each other away. After a fix, the same 16,000 tests held none.</p>
+<p>The engine and the way it is made carry 114 written safeguards. Three of them: the order of the options can never be learned, the files on the phone are the files that were tested, and every spoken sentence of the audio course is tied to an entry in the app.</p></div></section>
+<section class="end" id="contact"><h2>Contact</h2><div class="t"><h3>I’m looking for a supervisor from <span class="nowrap">mid-2027</span> for research on how AI, as it becomes part of daily life, changes the way people communicate and relate to each other.</h3><p class="links"><a class="email-link" href="#contact">Email</a><noscript><span>anthonycperry21 (at) gmail.com</span></noscript><a href="cv.html">CV</a><a href="https://www.linkedin.com/in/anthony-c-perry">LinkedIn</a><a href="https://orcid.org/0009-0000-2598-1296">ORCID</a><a href="https://github.com/aperry938">GitHub</a></p></div></section>
+</main><footer><svg class="seal" viewBox="0 0 64 64" role="img" aria-label="Seal with the initials A P"><path d="M4 3.5 33 2.6 60.5 4 61.4 31 60 60.6 30 61.5 3.2 60 2.6 32Z" fill="var(--pine)"/><path d="M8 8H56V56H8Z" fill="none" stroke="var(--paper)" stroke-width="1.4"/><text x="32" y="42.5" text-anchor="middle" font-family="Shippori Mincho,Georgia,serif" font-weight="500" font-size="28" letter-spacing="-1.5" fill="var(--paper)">AP</text></svg><p>© 2026 Anthony C. Perry</p></footer></div><script>(function(){var u='anthonycperry21',d='gmail.com';document.querySelectorAll('.email-link').forEach(function(a){a.href='mailto:'+u+'@'+d;if(a.hasAttribute('data-show'))a.textContent=u+'@'+d})})()</script>
+</body></html>
