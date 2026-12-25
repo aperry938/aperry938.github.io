@@ -34,9 +34,6 @@ var pB=prog(`uniform float M;uniform vec2 sr;out vec2 sv;void main(){float s=mix
 var pT=prog(`layout(location=0)in vec4 a;out vec4 col;out float side;out float wd;uniform float tk;void main(){float e=float(gl_VertexID/2),s=mix(a.x,a.y,e);vec2 q=openAt(placeAt(s,.05*sin(s*17.)+.03*sin(s*41.)),K),q2=openAt(placeAt(s+.0004,.05*sin(s*17.)+.03*sin(s*41.)),K);float W=tk*S.y/900.,al=mix(.95,.5,smoothstep(3.2,4.,Zz))*G*(1.-smoothstep(.70,.95,s))*(1.-smoothstep(0.,.4,K));`+LINE+`col=vec4(paper,al);}`,EDGE);
 /* ---- terms that two apps share: hair over the empty middle; and the green trace of the loop ---- */
 var CURVE='vec2 bz(vec4 a,float b,float t){vec2 m=(a.xy+a.zw)*.5*b;return mix(mix(a.xy,m,t),mix(m,a.zw,t),t);}';
-var pC=prog(CURVE+`layout(location=0)in vec4 a;layout(location=1)in vec4 b;uniform float M;out vec4 col;out float side;out float wd;void main(){float t=float(gl_VertexID/2)/M;vec2 nn=normalize(vec2(a.y-a.w,a.z-a.x));
-#define HR(t) (bz(a,b.x,t)+nn*b.z*sin(6.2831853*(t)))
-vec2 q=HR(t),q2=HR(t+.01);float W=(.75+.55*ns(t*4.,b.y*90.))*S.y/900.,al=b.y*G*(1.-smoothstep(.12,.42,K))*(.65+.35*abs(2.*t-1.));`+LINE+`col=vec4(ink,al);}`,EDGE);
 var pG=prog(CURVE+`uniform vec4 ab;uniform vec2 ht;uniform float M,al0;out vec4 col;out float side;out float wd;void main(){float t=mix(ht.x,ht.y,float(gl_VertexID/2)/M);vec2 q=bz(ab,-1.,t),q2=bz(ab,-1.,t+.004);float hd=smoothstep(ht.y-.16,ht.y,t),W=(1.3+1.7*hd)*S.y/900.,al=al0*(.45+.55*hd);`+LINE+`col=vec4(pine,al);}`,EDGE);
 /* ---- the one line the stroke becomes: the 30-day ring ---- */
 var pR=prog(`uniform float M,rw,ra;out vec4 col;out float side;out float wd;void main(){float s=float(gl_VertexID/2)/M;vec2 q=openAt(placeAt(s,.18*sin(s*9.)),K),q2=openAt(placeAt(s+.001,.18*sin(s*9.)),K);float e=opened(K),W=rw*mix(.7+.6*ns(s*11.,3.),1.,e),al=ra*mix(smoothstep(0.,.02,s)*(1.-smoothstep(.93,1.,s)),1.,smoothstep(.55,.95,K));`+LINE+`col=vec4(ink,al);}`,EDGE);
@@ -47,11 +44,10 @@ function vao(d,n){var v=gl.createVertexArray();gl.bindVertexArray(v);var b=gl.cr
 var A0=122*Math.PI/180,SP=300*Math.PI/180,P=WD.P,tx=[];function along(p){return((A0-Math.atan2(P[p*2+1],P[p*2]))%6.2831853+6.2831853)%6.2831853/SP}
 WD.apps.forEach(function(a){var v=[],st=Math.max(1,(a.p1-a.p0)/400|0),p;for(p=a.p0;p<a.p1;p+=st){var s=along(p);v.push(s>1.1?0:s)}v.sort(function(x,y){return x-y});a.s0=v[v.length*.02|0];a.s1=v[v.length*.98|0]});
 var ord=WD.apps.slice().sort(function(a,b){return a.s0-b.s0});ord.forEach(function(a,x){var n=Math.round(a.w/100),s0=x?(ord[x-1].s1+a.s0)/2:.004,s1=x<ord.length-1?(a.s1+ord[x+1].s0)/2:.992,l=(s1-s0-.0012)/n;for(j=0;j<n;j++){var o=s0+.0006+l*j;tx.push(o,o+l*(.42+.40*R()),0,0)}});
-/* chords: real shared terms, the ones that cross furthest, never two from the same app */
+/* the middle stays clean, like the first circle of the page (his word, 12-26): a shared term shows only as the green line of the loop */
 var sh_=[],k;for(k=0;k<WD.shared.length;k+=2){var a=WD.shared[k],b=WD.shared[k+1],x=P[a*2]+P[b*2],y=P[a*2+1]+P[b*2+1];sh_.push([Math.hypot(x,y),a,b])}sh_.sort(function(x,y){return x[0]-y[0]});
-var cnt={},ch=[],dirs=[];function app(p){return WD.topics[WD.T[p]].app}sh_.slice().sort(function(x,y){return Math.abs(x[0]-1.12)-Math.abs(y[0]-1.12)}).forEach(function(e){var a=app(e[1]),b=app(e[2]),A=e[1]*2,B=e[2]*2,di;if(e[0]<.80||e[0]>1.62||ch.length>=5*8||cnt[a]||cnt[b])return;di=Math.atan2(P[A+1]+P[B+1],P[A]+P[B]);if(dirs.some(function(o){return Math.abs(Math.sin((o-di)/2))<.24}))return;dirs.push(di);cnt[a]=cnt[b]=1;ch.push(P[A],P[A+1],P[B],P[B+1],.74+.2*R(),.30+.14*R(),(R()<.5?-1:1)*(.05+.07*R()),0)});
 var way=sh_.length?[sh_[0][1],sh_[0][2]]:[0,1];
-var vS=vao(at,8),vT=vao(tx,4),vC=vao(ch.length?ch:[0,0,0,0,0,0,0,0],8),v0=gl.createVertexArray(),forced=null;
+var vS=vao(at,8),vT=vao(tx,4),v0=gl.createVertexArray(),forced=null;
 /* a small screen has a narrower stroke for the same hairs: less ink in each */function thin(v){return Math.max(.45,Math.min(1.1,Math.pow(v.H/(small?2.67:1.3)/692,.6)))}
 function hairs(w,G){var M=small?230:340,bt=(w&&w.BEAT||4.4)*6,ph=(w&&w.time||0)/bt;use(pS,G);gl.uniform1f(pS.u('M'),M);gl.uniform3f(pS.u('uB'),(ph-Math.floor(ph))*1.5-.12,0,w&&w.delay&&w.version>0?1:0);gl.uniform1fv(pS.u('dl'),dl);gl.bindVertexArray(vS.v);gl.drawArraysInstanced(5,0,(M+1)*2,vS.n)}
 var v,Z,k,g,sr,cl;function prep(x){v=x;Z=v.Z;k=forced!=null?forced:Math.max(0,Math.min(1,Z-4));if(Z<2.55&&!forced)return false;g=ss(2.6,3.75,Z);cl=ss(3.3,3.9,Z);sr=[0,1.12];var asp=v.W/v.H,dc=Math.hypot(v.x,v.y),reach=v.h*Math.hypot(1,asp)*1.08;
@@ -62,7 +58,6 @@ function draw(x,w){breath(w);if(x.link&&!forced)way=x.link;if(!prep(x))return;
  gl.enable(3042);gl.blendFunc(1,771);gl.bindVertexArray(v0);
  if(k<.56){use(pB,ss(2.9,3.9,Z));gl.uniform1f(pB.u('M'),400);gl.drawArrays(5,0,802)}
  if(cl<1)hairs(w,g*(2.4-1.4*ss(3,4,Z))*thin(v)*(1-cl));
- if(ch.length&&k<.43&&Z>3.2){use(pC,ss(3.3,4,Z));gl.uniform1f(pC.u('M'),48);gl.bindVertexArray(vC.v);gl.drawArraysInstanced(5,0,98,vC.n)}
  if(k<.41){use(pT,g);gl.uniform1f(pT.u('tk'),1.1+1.1*(1-ss(2.8,4,Z)));gl.bindVertexArray(vT.v);gl.drawArraysInstanced(5,0,4,vT.n)}
  gl.bindVertexArray(v0);
  if(k>0){var hd=ss(.0,.30,k),tl=.5*ss(.26,.46,k),hh=hd-(hd-.5)*ss(.26,.46,k),a=way[0],b=way[1],dot=ss(.14,.22,k)*(1-ss(.30,.50,k));
@@ -70,7 +65,7 @@ function draw(x,w){breath(w);if(x.link&&!forced)way=x.link;if(!prep(x))return;
   use(pR,1);gl.uniform1f(pR.u('M'),360);gl.uniform1f(pR.u('rw'),1+2.4*(1-ss(.35,1,k)));gl.uniform1f(pR.u('ra'),ss(.42,.78,k)*(1-ss(.84,1,k))*.9);gl.drawArrays(5,0,722);
   if(dot>0){use(pD,1);gl.uniform1f(pD.u('rad'),(2.2+2.6*ss(.2,.5,k))*v.H/900);gl.uniform1f(pD.u('al0'),dot);gl.drawArrays(5,0,4)}}
  gl.bindVertexArray(null)}
-return{draw:draw,over:over,loop:function(k,o){forced=k;if(o)way=[o.a,o.b]},way:function(){return way},chords:vC.n}}
+return{draw:draw,over:over,loop:function(k,o){forced=k;if(o)way=[o.a,o.b]},way:function(){return way}}}
 /* the shape of the stroke, the same numbers as world.py; s 0..1 along it, v -1..1 across it */
 Enso.INK=`
 float h1(float n){return fract(sin(n)*43758.5453);}float ns(float x,float k){float i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(h1(i+k*17.31),h1(i+1.+k*17.31),f);}
