@@ -86,3 +86,46 @@ section>.drawn{padding:44px 0 52px}.drawn.stress figcaption{max-width:38em}.draw
 @media(min-width:640px){.drawn img{width:min(100%,820px)}.drawn.stress img{width:min(100%,520px)}}
 @media(min-width:1000px){.drawn img,.drawn.stress img{width:min(100%,1240px)}.drawn.evening img{height:max(calc(min(100vw,1240px)*0.6751),37.976vw);object-fit:cover}}
 @media(max-width:860px){.pictures .drawn+.drawn{margin-top:92px}.drawn figcaption{margin-top:22px;font-size:1.2rem;line-height:1.46}section>.drawn{padding:22px 0 30px}}
+/* Meridian Labs: the year, a measured figure: words left, ring right, never centered like the brush circles */
+.year { --me: var(--pine); --ag: #AC7626; --year-ink: var(--ink); --year-soft: var(--soft); --year-serif: "Shippori Mincho", Georgia, serif; --year-sans: "Zen Kaku Gothic New", "Helvetica Neue", sans-serif; --year-weight: 400; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: 1fr auto auto 1fr; gap: 0 60px; padding-top: 72px; }
+.year h2 { grid-area: 2 / 1; font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; }
+.year h2 span { color: var(--pine); }
+.year-ring { grid-area: 1 / 2 / 5 / 3; align-self: center; }
+.year-text { grid-area: 3 / 1; margin-top: 32px; }
+.year-hours { padding-left: 20px; border-left: 3px solid var(--me); }
+.year-ag { border-color: var(--ag); margin-top: 26px; }
+.year-n { font: 400 2.75rem/1 var(--year-serif); letter-spacing: -0.02em; }
+.year-l { margin-top: 6px; font-size: 1.125rem; line-height: 1.4; }
+.year-d { margin-top: 2px; font-size: 1rem; line-height: 1.55; color: var(--soft); text-wrap: balance; }
+.year-facts { display: flex; justify-content: space-between; gap: 16px; margin: 30px 0 0; padding: 22px 0 0; list-style: none; border-top: 1px solid var(--line); font-size: .95rem; line-height: 1.4; color: var(--soft); }
+.year-facts b { display: block; font: 400 1.5rem/1.2 var(--year-serif); color: var(--ink); }
+.year-note { margin-top: 22px; font-size: .9rem; line-height: 1.55; color: var(--soft); }
+.year-ring { position: relative; aspect-ratio: 1; }
+.year-ring canvas, .year-ring svg, .year-ring img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.year-ring path { fill: none; stroke: var(--line); }
+.year-ring text { font-family: var(--year-sans); font-size: 14px; text-anchor: middle; fill: var(--year-soft); }
+.year-ring .year-h { font-size: 12.5px; }
+.year-ring .year-days { font-family: var(--year-serif); font-weight: var(--year-weight); font-size: 52px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; fill: var(--year-ink); }
+.year-ring .year-of { font-size: 15px; }
+.year-keep { white-space: nowrap; }
+@media (max-width: 1100px) {
+    .year { column-gap: 40px; }
+    .year-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; }
+    .year-ring text, .year-ring .year-of { font-size: 17px; }
+    .year-ring .year-h { font-size: 16px; }
+}
+@media (max-width: 860px) {
+    .year { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; padding-top: 44px; }
+    .year h2, .year-ring, .year-text { grid-area: auto; }
+    .year-ring { width: 100%; max-width: 620px; margin-top: 18px; justify-self: center; }
+}
+@media (max-width: 700px) {
+    .year-ring text, .year-ring .year-h { font-size: 21px; }
+    .year-ring .year-days { font-size: 58px; }
+    .year-ring .year-of { font-size: 21px; }
+    .year-ring { width: calc(100% + 16px); margin-left: -8px; }
+    .year-text { margin-top: 22px; }
+    .year-n { font-size: 2.375rem; }
+}
+/* the parts of the page, at its top */
+.parts{margin-top:30px;max-width:none;gap:4px 22px}
