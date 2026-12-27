@@ -7,7 +7,7 @@
 - [Start page](https://aperry938.github.io/): Work, research and background in short
 - [Study: Judgment-Free but Not Risk-Free](https://aperry938.github.io/survey-study.html): Pre-registered study (N = 55) of AI use and self-disclosure: question, method, results, limits, replication. People who talk to AI about personal matters reported greater willingness to open up to a new acquaintance than people who use no AI chatbots, d = 1.08, or 0.87 under the stricter pre-registered exclusions. A survey at one point in time shows a difference, not its cause.
 - [Research](https://aperry938.github.io/research.html): What I work on, the study in one paragraph, and where to read more
-- [How learning is achieved: the engine of Meridian Labs](https://aperry938.github.io/meridian-labs.html): How the learning engine works, what it rests on, how every question is checked, and its 114 safeguards
+- [How learning is achieved: the engine of Meridian Labs](https://aperry938.github.io/meridian-labs.html): How the learning engine works in seven drawings, how every question is checked, the year of work behind it, its rules, and the research they rest on
 - [ZENith](https://aperry938.github.io/zenith.html): Feedback on yoga form through a webcam; recordings of one person, 2025
 - [About](https://aperry938.github.io/about.html): Biography: Germany, Air Force, kinesiology, computer science
 - [CV](https://aperry938.github.io/cv.html): Full CV, also as a [PDF](https://aperry938.github.io/pdfs/perry-cv.pdf)
